@@ -70,8 +70,8 @@ export default function Navbar() {
   };
   useEffect(() => () => clearTimeout(timerCierre.current), []);
 
-  // Orden del menú: La Casa primero, después La Asociación.
-  // "Agenda" ya no va en la barra: quedó como ítem dentro de "La Casa".
+  // Orden del menú: La Casa, La Asociación, Audioguías y Contacto.
+  // "La Asociación" y "Audioguías" son accesos directos, sin desplegable.
   const mainLinks = [
     {
       to: "/historia",
@@ -82,37 +82,10 @@ export default function Navbar() {
         { to: "/historia", label: t.nav.personajes },
         { to: "/historia/investigaciones", label: t.nav.investigaciones },
         { to: "/historia/galeria", label: t.nav.galeria },
-        { to: "/agenda/eventos", label: t.nav.agenda },
       ],
     },
-    {
-      to: "/quienes-somos",
-      label: t.nav.asociacion,
-      children: [
-        { to: "/quienes-somos", label: t.nav.quienesSomos },
-        { to: "/asociacion/comision-directiva", label: t.nav.comision },
-        { to: "/asociacion/socios", label: t.nav.socios },
-        { to: "/asociacion/padrinazgos", label: t.nav.padrinazgos },
-      ],
-    },
-    {
-      to: "/centro",
-      label: t.nav.centro,
-      children: [
-        { to: "/centro/laboratorio", label: t.nav.laboratorio },
-        { to: "/centro/talleres", label: t.nav.talleres },
-        { to: "/centro/visitas", label: t.nav.visitas },
-      ],
-    },
-    {
-      to: "/inmersiva/audioguias",
-      label: t.nav.inmersiva,
-      children: [
-        { to: "/inmersiva/audioguias", label: t.nav.audioguiasPaisaje },
-        { to: "/inmersiva/gemelo-digital", label: t.nav.gemelo },
-        { to: "/inmersiva/accesibilidad", label: t.nav.accesibilidad },
-      ],
-    },
+    { to: "/asociacion", label: t.nav.asociacion, children: [] },
+    { to: "/inmersiva/audioguias", label: t.nav.audioguias, children: [] },
     {
       to: "/contacto/escribinos",
       label: t.nav.contacto,
@@ -156,8 +129,10 @@ export default function Navbar() {
           {mainLinks.map((link) => (
             <div
               key={link.label}
-              className={`navbar__item${abierto === link.label ? " is-open" : ""}`}
-              onMouseEnter={() => abrirMenu(link.label)}
+              className={`navbar__item${
+                link.children.length && abierto === link.label ? " is-open" : ""
+              }`}
+              onMouseEnter={() => (link.children.length ? abrirMenu(link.label) : setAbierto(null))}
               onMouseLeave={cerrarConDemora}
             >
               <Link
@@ -166,9 +141,10 @@ export default function Navbar() {
                 onClick={blurOnClick}
               >
                 {link.label}
-                <Chevron />
+                {link.children.length > 0 && <Chevron />}
               </Link>
 
+              {link.children.length > 0 && (
               <div className="navbar__dropdown">
                 <div className="navbar__dropdown-grid">
                   {link.children.map((child) => (
@@ -184,6 +160,7 @@ export default function Navbar() {
                   ))}
                 </div>
               </div>
+              )}
             </div>
           ))}
         </nav>

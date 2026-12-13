@@ -1,12 +1,12 @@
 import { Routes, Route, Navigate } from "react-router-dom";
 import Navbar from "./components/Navbar.jsx";
 import Footer from "./components/Footer.jsx";
+import ScrollToTop from "./components/ScrollToTop.jsx";
 import PaginaProvisoria from "./components/PaginaProvisoria.jsx";
 import Home from "./pages/Home.jsx";
 import Galeria from "./pages/Galeria.jsx";
 import Visita from "./pages/Visita.jsx";
 import Entradas from "./pages/Entradas.jsx";
-import QuienesSomos from "./pages/QuienesSomos.jsx";
 import Historia from "./pages/Historia.jsx";
 import Cronologia from "./pages/Cronologia/Cronologia.jsx";
 import GaleriaFotos from "./pages/GaleriaFotos/GaleriaFotos.jsx";
@@ -16,7 +16,6 @@ import paginas from "./data/paginas.js";
 
 // Páginas nuevas todavía sin contenido: [ruta, clave en t.nav]
 const provisorias = [
-  ["/asociacion/socios", "socios"],
   ["/asociacion/padrinazgos", "padrinazgos"],
   ["/centro/laboratorio", "laboratorio"],
   ["/centro/talleres", "talleres"],
@@ -33,6 +32,7 @@ const provisorias = [
 export default function App() {
   return (
     <>
+      <ScrollToTop />
       <Navbar />
       <main>
         <Routes>
@@ -44,13 +44,16 @@ export default function App() {
 
           <Route path="/visita" element={<Visita />} />
           <Route path="/entradas" element={<Entradas />} />
-          <Route path="/quienes-somos" element={<QuienesSomos />} />
+          {/* La Asociación: una sola página con Quiénes somos, Comisión Directiva y Socios */}
+          <Route path="/asociacion" element={<PaginaContenido pagina={paginas.asociacion} />} />
+          <Route path="/quienes-somos" element={<Navigate to="/asociacion" replace />} />
+          <Route path="/asociacion/comision-directiva" element={<Navigate to="/asociacion#comision" replace />} />
+          <Route path="/asociacion/socios" element={<Navigate to="/asociacion#socios" replace />} />
           <Route path="/historia" element={<Historia />} />
           <Route path="/historia/cronologia" element={<Cronologia />} />
           <Route path="/historia/galeria" element={<GaleriaFotos />} />
 
           {/* Páginas institucionales (contenido en src/data/paginas.js) */}
-          <Route path="/asociacion/comision-directiva" element={<PaginaContenido pagina={paginas.comisionDirectiva} />} />
           <Route path="/historia/museo-de-sitio" element={<PaginaContenido pagina={paginas.museoSitio} />} />
           <Route path="/historia/investigaciones" element={<PaginaContenido pagina={paginas.investigaciones} />} />
 

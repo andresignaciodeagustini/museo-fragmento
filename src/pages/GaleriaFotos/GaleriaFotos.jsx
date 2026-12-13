@@ -46,7 +46,7 @@ function Chevron({ dir }) {
 export default function GaleriaFotos() {
   const { lang } = useLanguage();
   const labels = LABELS[lang] ?? LABELS.es;
-  const { titulo, subtitulo, fotos } = galeriaFotos;
+  const { titulo, subtitulo, fotos, grupos } = galeriaFotos;
   const total = fotos.length;
 
   const [index, setIndex] = useState(0);
@@ -147,24 +147,40 @@ export default function GaleriaFotos() {
           <p className={styles.subtitle}>{subtitulo[lang]}</p>
         </header>
 
-        {/* ---------- Grilla de miniaturas ---------- */}
-        <ul className={styles.grid}>
-          {fotos.map((f, i) => (
-            <li key={f.src}>
-              <button
-                type="button"
-                className={`${styles.thumb} ${i === index ? styles.thumbActive : ""}`}
-                onClick={() => elegir(i)}
-                aria-current={i === index}
-              >
-                <img src={f.src} alt={f.titulo[lang]} loading="lazy" />
-              </button>
-              <p className={styles.thumbCaption}>
-                {(f.miniatura ?? f.titulo)[lang]}
-              </p>
-            </li>
-          ))}
-        </ul>
+        {/* ---------- Grillas de miniaturas, una por grupo ---------- */}
+        {grupos.map((g) => {
+          const delGrupo = fotos
+            .map((f, i) => ({ f, i }))
+            .filter(({ f }) => f.grupo === g.id);
+          if (delGrupo.length === 0) return null;
+          return (
+            <section key={g.id} className={styles.grupo}>
+              <h2 className={styles.grupoTitulo}>{g.titulo[lang]}</h2>
+              <ul className={styles.grid}>
+                {delGrupo.map(({ f, i }) => (
+                  <li key={f.src}>
+                    <button
+                      type="button"
+                      className={`${styles.thumb} ${g.vertical ? styles.thumbVertical : ""} ${f.ajuste === "contain" ? styles.thumbEntera : ""} ${i === index ? styles.thumbActive : ""}`}
+                      onClick={() => elegir(i)}
+                      aria-current={i === index}
+                    >
+                      <img
+                        src={f.src}
+                        alt={f.titulo[lang]}
+                        loading="lazy"
+                        style={f.posicion ? { objectPosition: f.posicion } : undefined}
+                      />
+                    </button>
+                    <p className={styles.thumbCaption}>
+                      {(f.miniatura ?? f.titulo)[lang]}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          );
+        })}
       </div>
     </article>
   );

@@ -74,11 +74,6 @@ export default function Historia() {
       </header>
 
       <section className={styles.grilla}>
-        <Tarjeta
-          to="/historia/cronologia"
-          img="/assets/home/cronologia.png"
-          titulo={t.nav.cronologia}
-        />
         {lista.map((p) => (
           <Tarjeta
             key={p.slug}

@@ -35,7 +35,8 @@
     "noticias": "Noticias y Actualidad",
     "escribinos": "Escribinos",
     "experiencia": "Compartí tu Experiencia",
-    "redes": "Redes Sociales"
+    "redes": "Redes Sociales",
+    "audioguias": "Audioguías"
   },
   "hero": {
     "titulo": "Audio Guía",
@@ -45,7 +46,7 @@
     "cta_entradas": "Donaciones"
   },
   "bienvenida": {
-    "titulo": "Bienvenidos a la Casa Sobre el Arroyo",
+    "titulo": "Bienvenidos a la Casa sobre el Arroyo",
     "texto": "Un patrimonio arquitectónico, natural y cultural único, abierto a la comunidad.",
     "boton": "Audioguías"
   },
@@ -77,8 +78,8 @@
       "texto": "Innovación, formación y vínculo con la comunidad."
     },
     "inmersiva": {
-      "titulo": "AACASA Inmersiva",
-      "texto": "Experiencia digital y accesibilidad para todos."
+      "titulo": "Audioguías",
+      "texto": "Recorré la casa y su paisaje sonoro."
     },
     "agenda": {
       "titulo": "Agenda",
@@ -98,10 +99,10 @@
     "ayudaTitulo": "Ayudá a preservar este patrimonio",
     "ayudaTexto": "Tu aporte acompaña el cuidado y la difusión de la Casa sobre el Arroyo.",
     "donar": "Donar",
-    "entradaTitulo": "Entrada gratuita",
+    "entradaTitulo": "Entrada",
     "direccion": "Quintana 3998.\nesquina Funes\nMar del Plata, Buenos Aires\nArgentina",
     "horariosTitulo": "Horarios del parque",
-    "horarios": "Lunes a viernes\nDe 8:30 a 14:30 h",
+    "horarios": "Los horarios del parque y de las visitas pueden cambiar. Consultalos en la página oficial.",
     "visitas": "Visitas al interior: con inscripción previa.",
     "contactoTitulo": "Contacto",
     "comoLlegarTitulo": "Cómo llegar",
@@ -112,14 +113,15 @@
     "cronologia": "Cronología",
     "galeria": "Galería de fotos",
     "personalidades": "Personalidades",
-    "quienesSomos": "Quiénes somos",
+    "quienesSomos": "La Asociación",
     "enlacesTitulo": "Enlaces de interés",
     "archivo": "Archivo Amancio Williams",
     "municipalidad": "Municipalidad de General Pueyrredón",
     "agradTitulo": "Agradecimientos",
-    "agradTexto": "A la Asociación Amigos Casa sobre el Arroyo, por su compromiso con la preservación y difusión de este patrimonio.",
+    "agradTexto": "La Asociación Amigos Casa sobre el Arroyo agradece a todas las personas e instituciones que en el tiempo y al futuro, han brindado su apoyo y colaboración para la salvaguarda y legado de este bien cultural y natural de excepción.",
     "conoce": "Conocé la Asociación",
     "copy": "Casa sobre el Arroyo - Mar del Plata, Argentina",
-    "desarrollado": "Desarrollado por"
+    "desarrollado": "Desarrollado por",
+    "horariosBoton": "Ver horarios actualizados"
   }
 }

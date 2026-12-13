@@ -4,6 +4,7 @@
 // hero: { src, alt, posicion, ajuste }
 //   posicion = encuadre del recorte ("center 20%"), solo en modo normal
 //   ajuste   = "contain" muestra la foto ENTERA (sin recortar) con fondo borroso a los costados
+//   alto     = altura máxima propia de esta portada (ej. "62vh"); si no se pone, se usa la general
 //
 // Cada bloque: texto { es: [párrafos], en: [párrafos] } y, opcionalmente,
 //   imagen:   { src, alt, pie, ancho }             → una imagen
@@ -50,19 +51,32 @@ const biografias = {
       {
         texto: {
           es: [
-            "Su influencia excedió ampliamente la composición. Fundó y dirigió durante décadas el Conservatorio de Música de Buenos Aires, escribió materiales teóricos y didácticos y formó a varias generaciones de intérpretes y compositores. Su obra suele asociarse con el desarrollo del nacionalismo musical argentino por la manera en que integró procedimientos de la tradición académica europea con materiales y ritmos locales. Entre sus páginas más conocidas se encuentran El rancho abandonado y los Aires de la Pampa.",
+            "Su influencia excedió ampliamente la composición. Fundó y dirigió durante décadas el Conservatorio de Música de Buenos Aires, escribió materiales teóricos y didácticos y formó a varias generaciones de intérpretes y compositores. Su obra suele asociarse con el desarrollo del nacionalismo musical argentino por la manera en que integró procedimientos de la tradición académica europea con materiales y ritmos locales. Entre sus páginas más conocidas se encuentran El rancho abandonado y los Aires de la Pampa. Intervino en la revisión melódica y técnica del Himno Nacional Argentino, entre otros aportes.",
           ],
           en: [
-            "His influence went far beyond composition. For decades he founded and directed the Buenos Aires Conservatory of Music, wrote theoretical and teaching materials, and trained several generations of performers and composers. His work is often associated with the development of Argentine musical nationalism because of the way he combined techniques from the European academic tradition with local materials and rhythms. Among his best-known pieces are El rancho abandonado and Aires de la Pampa.",
+            "His influence went far beyond composition. For decades he founded and directed the Buenos Aires Conservatory of Music, wrote theoretical and teaching materials, and trained several generations of performers and composers. His work is often associated with the development of Argentine musical nationalism because of the way he combined techniques from the European academic tradition with local materials and rhythms. Among his best-known pieces are El rancho abandonado and Aires de la Pampa. Among other contributions, he took part in the melodic and technical revision of the Argentine National Anthem.",
           ],
         },
-        imagen: {
-          src: "/assets/Alberto/2.jpg",
-          alt: {
-            es: "Alberto Williams caminando por el parque",
-            en: "Alberto Williams walking through the park",
+        imagenes: [
+          {
+            src: "/assets/Alberto/2.jpg",
+            proporcion: 1,
+            posicion: "center 30%",
+            alt: {
+              es: "Alberto Williams caminando por el parque",
+              en: "Alberto Williams walking through the park",
+            },
           },
-        },
+          {
+            src: "/assets/Alberto/himno.jpg",
+            proporcion: 1, // mismo recuadro cuadrado que la foto de al lado
+            ajuste: "contain", // la partitura entra entera, sin recortes
+            alt: {
+              es: "Tapa de la partitura del Himno Nacional Argentino, versión de Alberto Williams (1910)",
+              en: "Cover of the Argentine National Anthem score, Alberto Williams's version (1910)",
+            },
+          },
+        ],
       },
       {
         texto: {
@@ -75,6 +89,7 @@ const biografias = {
         },
         imagen: {
           src: "/assets/Alberto/3.jpg",
+          ancho: "55%", // estampilla más chica, acompaña la altura del texto
           alt: {
             es: "Estampilla argentina de 6 pesos con el retrato de Alberto Williams, 1969",
             en: "Argentine 6-peso stamp with a portrait of Alberto Williams, 1969",
@@ -87,11 +102,12 @@ const biografias = {
   "amancio-williams": {
     anios: "1913–1989",
     subtitulo: {
-      es: "Arquitectura como vínculo entre padre, paisaje y vida",
-      en: "Architecture as a bond between father, landscape and life",
+      es: "Arquitectura como vínculo entre familia, paisaje y vida",
+      en: "Architecture as a bond between family, landscape and life",
     },
     hero: {
       src: "/assets/Amancio/6.jpg",
+      posicion: "center 30%", // Amancio asomado al balcón
       alt: {
         es: "La Casa sobre el Arroyo, vista exterior",
         en: "The House Over the Stream, exterior view",
@@ -144,8 +160,8 @@ const biografias = {
         imagenes: [
           {
             src: "/assets/Amancio/2.jpg",
-            proporcion: 1.12,
-            posicion: "center 45%",
+            proporcion: 0.8,
+            posicion: "center 35%",
             alt: {
               es: "Retrato de Amancio Williams junto a una escultura",
               en: "Portrait of Amancio Williams next to a sculpture",
@@ -153,8 +169,8 @@ const biografias = {
           },
           {
             src: "/assets/Amancio/5.jpg",
-            proporcion: 1.36,
-            posicion: "center 10%",
+            proporcion: 0.8,
+            posicion: "65% 20%",
             alt: {
               es: "Amancio Williams al aire libre",
               en: "Amancio Williams outdoors",
@@ -173,7 +189,8 @@ const biografias = {
     },
     hero: {
       src: "/assets/Delfina/1.png",
-      posicion: "center 45%",
+      posicion: "center 40%",
+      alto: "62vh", // un poco más alta que las otras para que entre la cara completa
       alt: {
         es: "Retrato de Delfina Gálvez Bunge",
         en: "Portrait of Delfina Gálvez Bunge",
@@ -183,10 +200,10 @@ const biografias = {
       {
         texto: {
           es: [
-            "Delfina Gálvez Bunge (1913-2014) fue arquitecta y una de las mujeres pioneras de la arquitectura moderna argentina. Ingresó a la Facultad de Arquitectura de la Universidad de Buenos Aires en 1931 y allí conoció a Amancio Williams, con quien se casó en 1941. Durante los primeros años de su vida profesional trabajaron conjuntamente en diversos proyectos y desarrollaron una práctica en la que arquitectura, equipamiento y paisaje eran pensados de manera integrada.",
+            "Delfina Gálvez Bunge (1913-2014) fue arquitecta y una de las mujeres pioneras de la arquitectura moderna argentina. Ingresó a la Facultad de Arquitectura de la Universidad de Buenos Aires en 1931 y allí conoció a Amancio Williams, con quien se casó en 1941. Fue madre de sus ocho hijos.",
           ],
           en: [
-            "Delfina Gálvez Bunge (1913-2014) was an architect and one of the pioneering women of Argentine modern architecture. She entered the Faculty of Architecture of the University of Buenos Aires in 1931, where she met Amancio Williams, whom she married in 1941. During the early years of her professional life they worked together on several projects and developed a practice in which architecture, furnishings and landscape were conceived as a whole.",
+            "Delfina Gálvez Bunge (1913-2014) was an architect and one of the pioneering women of Argentine modern architecture. She entered the Faculty of Architecture of the University of Buenos Aires in 1931, where she met Amancio Williams, whom she married in 1941. She was the mother of their eight children.",
           ],
         },
         imagen: {
@@ -217,10 +234,10 @@ const biografias = {
       {
         texto: {
           es: [
-            "La cuestión requiere, al mismo tiempo, cierta delicadeza histórica: la propia Delfina tendió en entrevistas posteriores a minimizar su participación en varias obras de Amancio y, en el caso de la Casa, se atribuyó principalmente intervenciones relacionadas con el mobiliario y el jardín. Esa tensión entre su propio relato y la documentación contemporánea vuelve su figura especialmente interesante. Reconocerla hoy no significa inventar una autoría, sino volver sobre documentos que permiten comprender de manera más completa cómo se produjo la obra.",
+            "La cuestión requiere, al mismo tiempo, cierta delicadeza histórica: la propia Delfina ha minimizado su participación en varias obras de Amancio (“porque siempre Amancio tenía las mejores ideas…”) y, con referencia a la Casa, se atribuyó principalmente intervenciones relacionadas con el mobiliario y el jardín. Esa tensión entre su propio relato y la documentación contemporánea vuelve su figura especialmente interesante. Su amplio bagaje cultural, su conocimiento de idiomas, que conectó directamente con la modernidad de su momento, tal el caso de Le Corbusier, o en otro orden, su inmensa hospitalidad que sumaba a su familia los alumnos de Amancio, logrando integralidad entre teoría y práctica… Reconocerla hoy es comprender de manera más completa cómo se vivía en ese mundo de ebullición creativa de Amancio y Delfina.",
           ],
           en: [
-            "The question also calls for a certain historical delicacy: in later interviews Delfina herself tended to downplay her participation in several of Amancio's works and, in the case of the House, attributed to herself mainly interventions related to the furniture and the garden. That tension between her own account and the contemporary documentation makes her figure especially interesting. Recognizing her today does not mean inventing an authorship, but returning to documents that allow a fuller understanding of how the work came about.",
+            "The question also calls for a certain historical delicacy: Delfina herself played down her participation in several of Amancio's works (\"because Amancio always had the best ideas…\") and, in the case of the House, attributed to herself mainly interventions related to the furniture and the garden. That tension between her own account and the contemporary documentation makes her figure especially interesting. Her broad cultural background and her knowledge of languages connected her directly with the modernity of her time, as in the case of Le Corbusier; in another sphere, her immense hospitality welcomed Amancio's students into the family, bringing theory and practice together… Recognizing her today means understanding more fully how life was lived in that world of creative ferment of Amancio and Delfina.",
           ],
         },
         imagen: {

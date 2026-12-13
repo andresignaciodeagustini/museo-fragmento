@@ -20,7 +20,7 @@ const foto = (es, en, archivo = "") => ({
 
 const LA_CASA = { to: "/historia", label: { es: "La Casa", en: "The House" } };
 const QUIENES = {
-  to: "/quienes-somos",
+  to: "/asociacion",
   label: { es: "Quiénes somos", en: "About us" },
 };
 
@@ -355,9 +355,8 @@ const investigaciones = {
     ...foto(
       "Plano de implantación de la Casa con trazados geométricos",
       "Site plan of the House with geometric tracings",
-      "investigaciones-plano.jpg"
+      "investigaciones-banner.jpg" // versión apaisada del plano, ocupa todo el ancho
     ),
-    posicion: "center 62%", // centrado en los círculos verdes y la casa
   },
   migas: [LA_CASA],
   titulo: { es: "Investigaciones e intervenciones", en: "Research and interventions" },
@@ -367,11 +366,11 @@ const investigaciones = {
         {
           texto: {
             es: [
-              "La Casa sobre el Arroyo es objeto de estudios que abordan su arquitectura, su singular estructura de hormigón armado, su relación con el paisaje, su historia y los desafíos de su conservación. La documentación de archivo, la investigación académica y el trabajo sostenido de especialistas permiten ampliar el conocimiento sobre este conjunto patrimonial y transmitir su valor a nuevas generaciones.",
-            ],
+        "La Casa sobre el Arroyo ha sido objeto de numerosos estudios sobre su arquitectura, su singular estructura de hormigón armado, su relación con el paisaje, su historia y los desafíos de su conservación. La documentación de archivo, la investigación académica y el trabajo de distintos especialistas ayudan a conocer mejor este conjunto patrimonial y a compartir su valor con las nuevas generaciones."
+      ],
             en: [
-              "The House over the Stream is the subject of studies on its architecture, its unique reinforced concrete structure, its relationship with the landscape, its history and the challenges of its conservation. Archival documentation, academic research and the sustained work of specialists expand our knowledge of this heritage ensemble and help pass on its value to new generations.",
-            ],
+        "The House over the Stream has been the subject of numerous studies on its architecture, its unique reinforced concrete structure, its relationship with the landscape, its history and the challenges of its conservation. Archival documentation, academic research and the work of different specialists help us better understand this heritage ensemble and share its value with new generations."
+      ],
           },
         },
       ],
@@ -381,104 +380,206 @@ const investigaciones = {
       "Herman Clinckspoor",
       "derecha",
       [
-        "La historia de la preservación de la Casa sobre el Arroyo no se explica únicamente a través de decretos, compras o restauraciones. También depende de personas que, mucho antes de que la recuperación fuera una política pública consolidada, comprendieron el valor excepcional del conjunto y dedicaron años a estudiarlo, registrarlo y defenderlo. Dentro de esa historia, la Asociación considera imprescindible recuperar la figura de Herman Clinckspoor y el trabajo sostenido que desarrolló junto con Graciela Di Iorio y otros especialistas vinculados con la conservación patrimonial.",
+        "La preservación de la Casa sobre el Arroyo es el resultado de decretos, adquisiciones y restauraciones, pero también del trabajo de personas que estudiaron, documentaron y defendieron el conjunto mucho antes de que su recuperación fuera una política pública. Entre ellas, la Asociación quiere destacar a Herman Clinckspoor, quien trabajó junto con Graciela Di Iorio y otros especialistas vinculados con la conservación patrimonial.",
+        "Según la documentación reunida por quienes trabajaron con él, Clinckspoor dedicó décadas a estudiar la Casa: sus proporciones, geometrías, relaciones matemáticas, implantación, estructura, paisaje y lógica proyectual. Para comprender esas lógicas de diseño, investigó también los aspectos musicales de la obra de Alberto Williams, compositor y padre de Amancio Williams, como una posible clave para leer las intenciones y necesidades al servicio musical presentes en la Casa. Ese conocimiento ayudó a interpretar aspectos de la obra que no resultan evidentes a simple vista y sirvió de base para pensar su conservación. Además de defender el edificio, aportó herramientas para comprenderlo."
       ],
       [
-        "The history of the preservation of the House over the Stream cannot be explained only through decrees, purchases or restorations. It also depends on people who, long before its recovery became established public policy, understood the ensemble's exceptional value and spent years studying, recording and defending it. Within that history, the Association considers it essential to recognize Herman Clinckspoor and the sustained work he carried out with Graciela Di Iorio and other heritage conservation specialists.",
+        "The preservation of the House over the Stream is the result of decrees, acquisitions and restorations, but also of the work of people who studied, documented and defended the ensemble long before its recovery became public policy. Among them, the Association wishes to highlight Herman Clinckspoor, who worked together with Graciela Di Iorio and other specialists in heritage conservation.",
+        "According to the documentation gathered by those who worked with him, Clinckspoor spent decades studying the House: its proportions, geometries, mathematical relationships, siting, structure, landscape and design logic. To understand that design logic, he also researched the musical aspects of the work of Alberto Williams, composer and father of Amancio Williams, as a possible key to reading the intentions and musical needs present in the House. That knowledge helped interpret aspects of the work that are not evident at first sight and served as a basis for thinking about its conservation. Beyond defending the building, he provided tools to understand it."
       ],
-      {
-        es: [
-          "Según la memoria y la documentación reunida por quienes trabajaron con él, Clinckspoor realizó durante décadas un estudio minucioso de la Casa: sus proporciones, geometrías, relaciones matemáticas, implantación, estructura, paisaje y lógica proyectual. Ese conocimiento acumulado permitió leer aspectos de la obra que no resultaban evidentes a simple vista y constituyó una base para pensar su conservación con fidelidad. Su aporte no debería presentarse solamente como el de un defensor apasionado del edificio, sino también como el de un investigador que produjo herramientas para comprenderlo.",
-          "Su compromiso se extendió a la defensa de la integridad territorial y ambiental del conjunto. La Casa sobre el Arroyo no puede separarse del parque, del cauce del arroyo, del pabellón de servicio ni de las visuales y recorridos que construyen su experiencia. La preservación de esa unidad fue una batalla sostenida durante años frente al deterioro, el riesgo de fragmentación del terreno y la posibilidad de que el valor inmobiliario terminara imponiéndose sobre el patrimonial. En ese contexto, la acción de Clinckspoor adquiere una dimensión cívica: preservar significaba evitar que una obra irreemplazable terminara reducida a parcelas y recuerdos.",
-        ],
-        en: [
-          "According to the memories and documentation gathered by those who worked with him, Clinckspoor spent decades carrying out a meticulous study of the House: its proportions, geometries, mathematical relationships, siting, structure, landscape and design logic. That accumulated knowledge made it possible to read aspects of the work that were not evident at first sight and provided a basis for planning its faithful conservation. His contribution should not be presented only as that of a passionate defender of the building, but also as that of a researcher who produced tools for understanding it.",
-          "His commitment extended to defending the territorial and environmental integrity of the ensemble. The House over the Stream cannot be separated from the park, the streambed, the service pavilion or the views and paths that shape the experience of it. Preserving that unity was a battle fought for years against deterioration, the risk of the land being subdivided and the possibility that real estate value would prevail over heritage value. In that context, Clinckspoor's work takes on a civic dimension: preserving meant preventing an irreplaceable work from being reduced to plots of land and memories.",
-        ],
-      }
+      { es: [
+        "También se ocupó de la integridad territorial y ambiental del conjunto. La Casa forma una unidad con el parque, el cauce del arroyo, el pabellón de servicio y las visuales y recorridos que dan forma a su experiencia. Durante años trabajó para sostener esa unidad frente al deterioro y al riesgo de fragmentación del terreno, una tarea que tuvo también una dimensión cívica: cuidar que la obra se conservara como conjunto."
+      ], en: [
+        "He also worked for the territorial and environmental integrity of the ensemble. The House forms a whole with the park, the streambed, the service pavilion and the views and paths that shape the experience of it. For years he worked to keep that unity intact against deterioration and the risk of the land being subdivided, a task that also had a civic dimension: making sure the work was preserved as a whole."
+      ] }
     ),
-
     investigador(
       "Graciela Di Iorio",
       "izquierda",
       [
-        "La recuperación de la Casa sobre el Arroyo es el resultado de un largo proceso de investigación, compromiso institucional y trabajo sostenido que comenzó mucho antes de su restauración. En esa trayectoria, Graciela Di Iorio ocupa un lugar fundamental. Durante más de dos décadas, junto con Herman Clinckspoor y otros especialistas, dedicó una parte significativa de su labor profesional al estudio, la documentación y la defensa del conjunto patrimonial.",
+        "La recuperación de la Casa sobre el Arroyo fue un proceso largo, que incluyó investigación, trabajo institucional y mucho esfuerzo sostenido, y que comenzó antes de la restauración. Graciela Di Iorio participó en ese camino desde la década de 1980, junto con Herman Clinckspoor y otros especialistas e instituciones, dedicando buena parte de su labor profesional al estudio, la documentación y la defensa del conjunto.",
+        "Su trabajo reunió conocimientos, recuperó antecedentes históricos y fue construyendo una memoria documental sobre la obra de Amancio Williams y Delfina Gálvez y sobre la importancia de preservar su integridad arquitectónica, paisajística y cultural."
       ],
       [
-        "The recovery of the House over the Stream is the result of a long process of research, institutional commitment and sustained work that began well before its restoration. Graciela Di Iorio holds a central place in that story. For more than two decades, together with Herman Clinckspoor and other specialists, she devoted a significant part of her professional work to studying, documenting and defending the heritage ensemble.",
+        "The recovery of the House over the Stream was a long process, involving research, institutional work and much sustained effort, and it began before the restoration. Graciela Di Iorio took part in that path from the 1980s, together with Herman Clinckspoor and other specialists and institutions, devoting much of her professional work to studying, documenting and defending the ensemble.",
+        "Her work brought knowledge together, recovered historical records and gradually built a documentary memory of the work of Amancio Williams and Delfina Gálvez and of the importance of preserving its architectural, landscape and cultural integrity."
       ],
-      {
-        es: [
-          "Su trabajo permitió reunir conocimientos, recuperar antecedentes históricos y construir una memoria documental indispensable para comprender la singularidad de la obra de Amancio Williams y Delfina Gálvez, así como la importancia de preservar su integridad arquitectónica, paisajística y cultural.",
-          "Su compromiso adquirió una nueva dimensión desde la gestión pública. A partir de su designación como directora de la Casa sobre el Arroyo durante la intendencia de Gustavo Pulti, Di Iorio impulsó un trabajo sistemático de recopilación, organización y digitalización de archivos, planos, investigaciones y documentación histórica. Su experiencia en el ámbito cultural, su capacidad de articulación institucional y el vínculo construido con investigadores, profesionales y organismos especializados contribuyeron a transformar décadas de conocimiento acumulado en herramientas concretas para la conservación. Esta tarea, muchas veces silenciosa y alejada de la visibilidad pública, permitió consolidar una base documental y técnica esencial para fundamentar y orientar las futuras intervenciones sobre el edificio.",
-          "La restauración y recuperación de la Casa sobre el Arroyo constituyen también la culminación de ese esfuerzo colectivo, sostenido a través de distintas etapas y gestiones. El trabajo previo de Di Iorio fue decisivo para generar las condiciones de conocimiento, documentación y articulación necesarias para avanzar hacia una intervención integral. Su trayectoria encontró continuidad en el trabajo institucional desarrollado junto con Magalí Marazzo, cuya participación desde la gestión cultural contribuyó a concretar la recuperación del conjunto. Reconocer el aporte de Graciela Di Iorio significa, en definitiva, reconocer que la preservación del patrimonio no comienza cuando se inicia una obra de restauración, sino mucho antes: cuando alguien asume la responsabilidad de investigarlo, comprenderlo, defenderlo y construir las condiciones para que su recuperación sea posible.",
-        ],
-        en: [
-          "Her work brought together knowledge, recovered historical records and built a documentary memory essential for understanding the uniqueness of Amancio Williams and Delfina Gálvez's work, as well as the importance of preserving its architectural, landscape and cultural integrity.",
-          "Her commitment took on a new dimension in public office. After being appointed director of the House over the Stream during Mayor Gustavo Pulti's administration, Di Iorio led a systematic effort to collect, organize and digitize archives, plans, research and historical documentation. Her experience in the cultural field, her ability to bring institutions together and the ties she built with researchers, professionals and specialized agencies helped turn decades of accumulated knowledge into concrete conservation tools. This work, often quiet and far from public view, consolidated an essential documentary and technical foundation to support and guide future interventions on the building.",
-          "The restoration and recovery of the House over the Stream are also the culmination of that collective effort, sustained across different stages and administrations. Di Iorio's earlier work was decisive in creating the knowledge, documentation and coordination needed to move toward a comprehensive intervention. Her path continued in the institutional work carried out with Magalí Marazzo, whose role in cultural management helped bring about the recovery of the ensemble. Recognizing Graciela Di Iorio's contribution ultimately means recognizing that heritage preservation does not begin when restoration work starts, but much earlier: when someone takes on the responsibility of researching it, understanding it, defending it and creating the conditions that make its recovery possible.",
-        ],
-      }
+      { es: [
+        "Más adelante continuó esa labor desde la gestión pública. Fue designada directora de la Casa sobre el Arroyo durante la intendencia de Gustavo Pulti y, en ese rol, impulsó la recopilación, organización y digitalización de archivos, planos, investigaciones y documentación histórica. Gracias a su experiencia en el ámbito cultural y a la relación con investigadores, profesionales y organismos especializados, ese conocimiento acumulado pudo convertirse en una base documental y técnica para orientar futuras intervenciones. Asimismo llevó a cabo diversas acciones de recuperación ambiental en el parque y curso de agua.",
+        "La restauración del conjunto fue el resultado de distintas etapas y gestiones. El trabajo de Di Iorio contribuyó a generar las condiciones de conocimiento y documentación para avanzar hacia una intervención integral, y tuvo continuidad en la etapa de gestión institucional que continuara Magalí Marazzo."
+      ], en: [
+        "She later continued that work in public office. She was appointed director of the House over the Stream during Mayor Gustavo Pulti's administration and, in that role, led the collection, organization and digitization of archives, plans, research and historical documentation. Thanks to her experience in the cultural field and her ties with researchers, professionals and specialized bodies, that accumulated knowledge could become a documentary and technical basis to guide future interventions. She also carried out several environmental recovery actions in the park and the watercourse.",
+        "The restoration of the ensemble was the result of different stages and administrations. Di Iorio's work helped create the knowledge and documentation needed to move toward a comprehensive intervention, and it was continued in the stage of institutional management carried on by Magalí Marazzo."
+      ] }
     ),
-
+    investigador(
+      "Magalí Marazzo",
+      "derecha",
+      [
+        "La recuperación integral de la Casa sobre el Arroyo tuvo también una etapa de gestión institucional y coordinación del proceso de restauración. En ella participó Magalí Marazzo, como directora del Museo Casa sobre el Arroyo y responsable de su gestión en la Secretaría de Obras y Planeamiento Urbano de la Municipalidad de General Pueyrredon.",
+        "Su tarea estuvo vinculada al seguimiento de la recuperación, a la articulación con los organismos públicos involucrados para el restauro y a la etapa final de las obras. En ese período se amplió el alcance de los trabajos previstos inicialmente, sumando intervenciones de seguridad perimetral, iluminación y recuperación del entorno, incluyendo el cauce del arroyo y el parque. Así, la intervención abarcó no sólo el edificio principal sino también su entorno inmediato."
+      ],
+      [
+        "The comprehensive recovery of the House over the Stream also had a stage of institutional management and coordination of the restoration process. Magalí Marazzo took part in it as director of the House over the Stream Museum and head of its management at the Department of Public Works and Urban Planning of the Municipality of General Pueyrredon.",
+        "Her work involved following up on the recovery, coordinating with the public bodies involved in the restoration and overseeing the final stage of the works. During that period the scope of the originally planned works was expanded to include perimeter security, lighting and the recovery of the surroundings, including the streambed and the park. The intervention thus covered not only the main building but also its immediate surroundings."
+      ],
+      { es: [
+        "Esta etapa culminó con la restauración de la vivienda y del pabellón de servicio y con la reapertura del Museo el 20 de abril de 2023, con presencia de autoridades nacionales, provinciales y municipales.",
+        "La restauración fue posible gracias a distintas etapas, responsabilidades y aportes: el conocimiento acumulado durante décadas y la capacidad de gestión para llevar adelante las obras necesarias."
+      ], en: [
+        "This stage culminated in the restoration of the house and the service pavilion and the reopening of the Museum on April 20, 2023, attended by national, provincial and municipal authorities.",
+        "The restoration was made possible by different stages, responsibilities and contributions: knowledge accumulated over decades and the management capacity to carry out the necessary works."
+      ] }
+    ),
     investigador(
       "Marcelo Gardinetti",
-      "derecha",
+      "izquierda",
       [
-        "El arquitecto Marcelo Gardinetti publicó en 2026 el ensayo Casa sobre el Arroyo: tectónica del paisaje, experiencia y temporalidad. Su análisis relaciona la estructura de hormigón, la experiencia espacial y la transformación del entorno natural. En particular, examina cómo el entubamiento del arroyo Las Chacras modifica la percepción del lugar y convierte parte de su experiencia original en memoria. Esta lectura contemporánea invita a comprender la casa no solo como objeto arquitectónico, sino también como una relación entre técnica, paisaje y tiempo.",
+        "El arquitecto Marcelo Gardinetti publicó en 2026 el ensayo Casa sobre el Arroyo: tectónica del paisaje, experiencia y temporalidad. Su análisis vincula la estructura de hormigón, la experiencia espacial y la transformación del entorno natural. En particular, examina cómo el entubamiento del arroyo Las Chacras modificó la percepción del lugar y convirtió parte de su experiencia original en memoria. Esta lectura contemporánea invita a pensar la Casa como una relación entre técnica, paisaje y tiempo, además de como objeto arquitectónico."
       ],
       [
-        "In 2026, architect Marcelo Gardinetti published the essay Casa sobre el Arroyo: tectónica del paisaje, experiencia y temporalidad (House over the Stream: landscape tectonics, experience and temporality). His analysis links the concrete structure, the spatial experience and the transformation of the natural surroundings. In particular, he examines how piping the Las Chacras stream underground changes the perception of the place and turns part of its original experience into memory. This contemporary reading invites us to understand the house not only as an architectural object, but also as a relationship between technique, landscape and time.",
+        "In 2026, architect Marcelo Gardinetti published the essay Casa sobre el Arroyo: tectónica del paisaje, experiencia y temporalidad (House over the Stream: landscape tectonics, experience and temporality). His analysis links the concrete structure, the spatial experience and the transformation of the natural surroundings. In particular, he examines how piping the Las Chacras stream changed the perception of the place and turned part of its original experience into memory. This contemporary reading invites us to think of the House as a relationship between technique, landscape and time, as well as an architectural object."
       ]
     ),
-
     investigador(
       "Daniel Merro Johnston",
-      "izquierda",
-      [
-        "El arquitecto Daniel Merro Johnston dedicó una investigación histórica y arquitectónica a la Casa sobre el Arroyo, publicada en 2014 bajo el título La Casa sobre el Arroyo: Amancio Williams en Argentina. A partir de documentos originales, correspondencia y testimonios, reconstruyó las circunstancias culturales y técnicas del proyecto y de su construcción. Junto con Juan Ignacio Rey Rey, estudió además el comportamiento estructural de la vivienda y los problemas que obligaron a rehacer parte de la bóveda durante la obra. Su trabajo ofrece una mirada documentada sobre el proceso creativo y constructivo de uno de los ejemplos más reconocidos de la arquitectura moderna argentina.",
-      ],
-      [
-        "Architect Daniel Merro Johnston devoted a historical and architectural study to the House over the Stream, published in 2014 as La Casa sobre el Arroyo: Amancio Williams en Argentina. Drawing on original documents, correspondence and testimonies, he reconstructed the cultural and technical circumstances of the project and its construction. Together with Juan Ignacio Rey Rey, he also studied the structural behavior of the house and the problems that made it necessary to rebuild part of the arch during construction. His work offers a well-documented view of the creative and building process behind one of the best-known examples of modern Argentine architecture.",
-      ]
-    ),
-
-    investigador(
-      "Pablo Mastropasqua",
       "derecha",
       [
-        "El arquitecto Pablo Mastropasqua ha abordado la situación patrimonial de la Casa sobre el Arroyo y las perspectivas de su recuperación. Su trabajo Casa sobre el Arroyo. Situación y perspectivas de su puesta en valor se inscribe en el debate sobre la conservación de la arquitectura moderna y la responsabilidad de las instituciones en su protección. A través de intervenciones públicas y aportes profesionales, sostuvo la importancia de avanzar en una restauración integral, acompañada por criterios técnicos y una visión de largo plazo para el conjunto.",
+        "El arquitecto Daniel Merro Johnston es autor de La Casa sobre el Arroyo: Amancio Williams en Argentina (2014), una investigación histórica y arquitectónica. A partir de documentos originales, correspondencia y testimonios, reconstruyó el contexto cultural y técnico del proyecto y de su construcción.",
+        "Junto con Juan Ignacio Rey Rey, estudió también el comportamiento estructural de la vivienda y los problemas que llevaron a rehacer parte de la bóveda durante la obra. Su trabajo ofrece una mirada documentada sobre el proceso creativo y constructivo de uno de los ejemplos más reconocidos de la arquitectura moderna argentina."
       ],
       [
-        "Architect Pablo Mastropasqua has examined the heritage status of the House over the Stream and the prospects for its recovery. His work Casa sobre el Arroyo. Situación y perspectivas de su puesta en valor (House over the Stream: current situation and prospects for its restoration) is part of the debate on conserving modern architecture and on the responsibility of institutions to protect it. Through public statements and professional contributions, he argued for a comprehensive restoration guided by technical criteria and a long-term vision for the ensemble.",
+        "Architect Daniel Merro Johnston is the author of La Casa sobre el Arroyo: Amancio Williams en Argentina (2014), a historical and architectural study. Drawing on original documents, correspondence and testimonies, he reconstructed the cultural and technical context of the project and its construction.",
+        "Together with Juan Ignacio Rey Rey, he also studied the structural behavior of the house and the problems that led to part of the vault being rebuilt during construction. His work offers a documented view of the creative and construction process of one of the best-known examples of Argentine modern architecture."
       ]
     ),
-
     investigador(
-      "Mario Boris Pangos",
+      "Pablo Mastropasqua",
       "izquierda",
       [
-        "El arquitecto paisajista Mario Boris Pangos investigó el conjunto desde la perspectiva del paisaje cultural. En su trabajo Sitio, Casa sobre el Arroyo. Apuntes para la preservación del conjunto, propone considerar el parque, la topografía y la relación histórica entre arquitectura y naturaleza como dimensiones inseparables del valor patrimonial. Su enfoque amplía la mirada más allá del edificio y subraya la necesidad de estudiar, proteger y gestionar el sitio en su totalidad, reconociendo al entorno como parte esencial de la experiencia concebida por Amancio Williams y Delfina Gálvez.",
+        "El arquitecto Pablo Mastropasqua abordó la situación patrimonial de la Casa y las perspectivas de su recuperación en el trabajo Casa sobre el Arroyo. Situación y perspectivas de su puesta en valor, que se inscribe en el debate sobre la conservación de la arquitectura moderna y el rol de las instituciones en su protección.",
+        "A través de intervenciones públicas y aportes profesionales, planteó la conveniencia de una restauración integral, con criterios técnicos y una mirada a largo plazo para el conjunto."
       ],
       [
-        "Landscape architect Mario Boris Pangos studied the ensemble from the perspective of cultural landscape. In his work Sitio, Casa sobre el Arroyo. Apuntes para la preservación del conjunto (Site, House over the Stream: notes for the preservation of the ensemble), he proposes treating the park, the topography and the historical relationship between architecture and nature as inseparable dimensions of its heritage value. His approach looks beyond the building and stresses the need to study, protect and manage the site as a whole, recognizing the surroundings as an essential part of the experience conceived by Amancio Williams and Delfina Gálvez.",
+        "Architect Pablo Mastropasqua examined the heritage status of the House and the prospects for its recovery in Casa sobre el Arroyo. Situación y perspectivas de su puesta en valor (House over the Stream: current situation and prospects for its restoration), part of the debate on conserving modern architecture and the role of institutions in protecting it.",
+        "Through public statements and professional contributions, he argued for a comprehensive restoration, with technical criteria and a long-term view of the ensemble."
       ]
     ),
-
+    investigador(
+      "Mario Boris Pangos",
+      "derecha",
+      [
+        "El arquitecto paisajista Mario Boris Pangos investigó el conjunto desde la perspectiva del paisaje cultural. En Sitio, Casa sobre el Arroyo. Apuntes para la preservación del conjunto, propone considerar el parque, la topografía y la relación histórica entre arquitectura y naturaleza como dimensiones inseparables de su valor patrimonial.",
+        "Su enfoque amplía la mirada más allá del edificio y plantea la necesidad de estudiar, proteger y gestionar el sitio en su totalidad, entendiendo el entorno como parte de la experiencia concebida por Amancio Williams y Delfina Gálvez."
+      ],
+      [
+        "Landscape architect Mario Boris Pangos studied the ensemble from the perspective of cultural landscape. In Sitio, Casa sobre el Arroyo. Apuntes para la preservación del conjunto (Site, House over the Stream: notes for the preservation of the ensemble), he proposes treating the park, the topography and the historical relationship between architecture and nature as inseparable dimensions of its heritage value.",
+        "His approach looks beyond the building and calls for studying, protecting and managing the site as a whole, understanding the surroundings as part of the experience conceived by Amancio Williams and Delfina Gálvez."
+      ]
+    ),
     investigador(
       "Juan Ignacio Rey Rey",
       null,
       [
-        "Juan Ignacio Rey Rey, junto con Daniel Merro Johnston, es autor de La estructura de la Casa sobre el Arroyo, investigación presentada en 2013. El estudio analiza el diseño resistente de la vivienda y revisa documentación del Archivo Williams para explicar las dificultades técnicas surgidas durante su ejecución, incluidas las desviaciones geométricas que llevaron a demoler y reconstruir parte de la estructura. Este aporte permite comprender la relación entre la ambición formal del proyecto, el cálculo y las exigencias concretas de su materialización.",
+        "Juan Ignacio Rey Rey es coautor, junto con Daniel Merro Johnston, de La estructura de la Casa sobre el Arroyo, investigación presentada en 2013. El estudio analiza el diseño resistente de la vivienda y revisa documentación del Archivo Williams para explicar las dificultades técnicas surgidas durante su ejecución, entre ellas las desviaciones geométricas que llevaron a demoler y reconstruir parte de la estructura."
       ],
       [
-        "Juan Ignacio Rey Rey, together with Daniel Merro Johnston, is the author of La estructura de la Casa sobre el Arroyo (The structure of the House over the Stream), a study presented in 2013. It analyzes the structural design of the house and reviews documents from the Williams Archive to explain the technical difficulties that arose during construction, including the geometric deviations that led to part of the structure being demolished and rebuilt. This contribution sheds light on the relationship between the project's formal ambition, its structural calculations and the practical demands of building it.",
+        "Juan Ignacio Rey Rey is co-author, with Daniel Merro Johnston, of La estructura de la Casa sobre el Arroyo (The structure of the House over the Stream), a study presented in 2013. It analyzes the structural design of the house and reviews documents from the Williams Archive to explain the technical difficulties that arose during construction, including the geometric deviations that led to part of the structure being demolished and rebuilt."
       ]
     ),
+
+    // Los hijos de Amancio Williams y Delfina Gálvez Bunge
+    {
+      separar: true,
+      titulo: {
+        es: "Los hijos de Amancio Williams y Delfina Gálvez Bunge",
+        en: "The children of Amancio Williams and Delfina Gálvez Bunge",
+      },
+      bloques: [
+        {
+          lado: "izquierda",
+          texto: {
+            es: [
+        "Amancio Williams y Delfina Gálvez Bunge tuvieron ocho hijos: Verónica, Florencia, Inés, Cristóbal, Gloria, Teresa, Pablo y Claudio. Criados en un entorno familiar atravesado por la arquitectura, la música y las letras, varios de ellos participaron activamente en la continuidad y difusión del legado de sus padres.",
+        "Su compromiso fue especialmente significativo en la preservación de la Casa sobre el Arroyo. A través del resguardo y la puesta en valor del archivo profesional, la recuperación de documentación histórica y el acompañamiento de las iniciativas de restauración, contribuyeron a conservar la memoria y la integridad de esta obra emblemática."
+      ],
+            en: [
+        "Amancio Williams and Delfina Gálvez Bunge had eight children: Verónica, Florencia, Inés, Cristóbal, Gloria, Teresa, Pablo and Claudio. Raised in a family shaped by architecture, music and literature, several of them took an active part in continuing and spreading their parents' legacy.",
+        "Their commitment was especially significant in the preservation of the House over the Stream. By safeguarding and promoting the professional archive, recovering historical documentation and supporting the restoration initiatives, they helped preserve the memory and integrity of this emblematic work."
+      ],
+          },
+          imagen: {
+            ...foto(
+              "Amancio Williams, Delfina Gálvez Bunge y sus hijos",
+              "Amancio Williams, Delfina Gálvez Bunge and their children",
+              "hijos-williams.jpg"
+            ),
+            entera: true,
+          },
+        },
+        { texto: { es: [
+        "Entre sus aportes se destaca el trabajo de Claudio Williams en la organización y difusión del Archivo Amancio Williams, así como la colaboración de la familia mediante planos y documentos fundamentales para orientar la recuperación de la casa y su parque.",
+        "Su participación permitió fortalecer la transmisión de un patrimonio arquitectónico y cultural que hoy vuelve a abrirse a la comunidad y al mundo."
+      ], en: [
+        "Their contributions include Claudio Williams's work organizing and promoting the Amancio Williams Archive, as well as the family's collaboration through plans and documents that were essential to guide the recovery of the house and its park.",
+        "Their involvement helped pass on an architectural and cultural heritage that is once again open to the community and the world."
+      ] } },
+      ],
+    },
+  ],
+};
+
+/* =====================================================================
+   LA ASOCIACIÓN (página única: Quiénes somos + Comisión Directiva + Socios)
+   Cada sección tiene un "id" para poder linkear directo: /asociacion#socios
+   ===================================================================== */
+const MAIL_ASOCIACION = "aacasa.mar.del.plata@gmail.com";
+
+const socios = {
+  separar: true,
+  id: "socios",
+  titulo: { es: "Socios", en: "Members" },
+  bloques: [
+    {
+      texto: {
+        // TODO: completar con las modalidades reales para asociarse cuando las envíe la Asociación.
+        es: [
+          "Sumarse a AACASA es una forma concreta de acompañar la preservación, el estudio y la difusión de la Casa sobre el Arroyo. La Asociación ofrece distintas modalidades para asociarse, pensadas para que cada persona pueda participar según sus posibilidades.",
+          `Si te interesa ser socio o socia, escribinos a ${MAIL_ASOCIACION} y te contamos cómo hacerlo.`,
+        ],
+        en: [
+          "Joining AACASA is a concrete way to support the preservation, study and promotion of the House over the Stream. The Association offers different membership options so that everyone can take part according to their possibilities.",
+          `If you would like to become a member, write to us at ${MAIL_ASOCIACION} and we will tell you how.`,
+        ],
+      },
+    },
+  ],
+};
+
+const [quienesPrimera, ...quienesResto] = quienesSomos.secciones;
+const [comisionPrimera, ...comisionResto] = comisionDirectiva.secciones;
+
+const asociacion = {
+  hero: quienesSomos.hero,
+  migas: [],
+  titulo: { es: "La Asociación", en: "The Association" },
+  subtitulo: quienesSomos.subtitulo,
+  secciones: [
+    { ...quienesPrimera, id: "quienes-somos", titulo: { es: "Quiénes somos", en: "About us" } },
+    ...quienesResto,
+    {
+      ...comisionPrimera,
+      separar: true,
+      id: "comision",
+      titulo: { es: "Comisión Directiva", en: "Board of Directors" },
+    },
+    ...comisionResto,
+    socios,
   ],
 };
 
 const paginas = {
+  asociacion,
   quienesSomos,
   comisionDirectiva,
   museoSitio,

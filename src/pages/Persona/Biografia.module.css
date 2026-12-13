@@ -10,7 +10,8 @@
   display: block;
   width: 100%;
   aspect-ratio: 21 / 10;
-  max-height: 70vh;
+  /* Más baja para que al entrar se vean también el nombre y los años */
+  max-height: 46vh;
   object-fit: cover;
   object-position: center;
 }
@@ -20,7 +21,7 @@
 .heroContain {
   position: relative;
   width: 100%;
-  height: clamp(300px, 66vh, 660px);
+  height: clamp(260px, 46vh, 520px);
   overflow: hidden;
   background: #d9d9d9;
 }
@@ -107,9 +108,13 @@
   border-bottom: none;
 }
 
-/* Con varias imágenes apiladas, el texto se alinea arriba */
-.variasImagenes {
-  align-items: start;
+/* Con varias imágenes: van una al lado de la otra (no apiladas), así la
+   columna de fotos tiene una altura parecida al texto y no quedan huecos */
+.variasImagenes .imagenes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 12px;
 }
 
 /* La columna de imágenes alterna de lado: derecha, izquierda, derecha... */

@@ -87,6 +87,8 @@ export const cronologia = {
       imagenes: [
         {
           src: "/assets/Cronologia/4.png",
+          mitad: true,
+          proporcion: 1.1,
           alt: {
             es: "Interior de la casa con el estudio musical y el comedor",
             en: "Interior of the house with the music studio and the dining room",
@@ -98,6 +100,8 @@ export const cronologia = {
         },
         {
           src: "/assets/Cronologia/5.png",
+          mitad: true,
+          proporcion: 1.1,
           alt: {
             es: "Terraza de la cubierta de la casa",
             en: "Terrace on the roof of the house",
@@ -117,15 +121,17 @@ export const cronologia = {
       },
       texto: {
         es: [
-          "Después del cierre de la radio en 1977, la propiedad continuó siendo mantenida mientras vivió Lago Beitía. Su fallecimiento, en 1991, dio inicio a un largo proceso sucesorio. Durante esos años la Casa quedó expuesta al abandono, al vandalismo y a dos incendios; el segundo, ocurrido en 2004, destruyó buena parte de sus carpinterías. La supervivencia material del conjunto se volvió entonces inseparable de una larga lucha patrimonial. Investigadores, arquitectos, vecinos e instituciones insistieron en que no se trataba únicamente de conservar un edificio aislado: Casa, pabellón de servicio, arroyo, arbolado y extensión del terreno formaban una unidad.",
+          "Después del cierre de la radio en 1977, la propiedad continuó siendo resguardada mientras vivió su propietario, Lago Beitía. Su fallecimiento, en 1991, dio inicio a un largo proceso sucesorio. Durante esos años la Casa quedó expuesta al abandono, al vandalismo y a dos incendios; el segundo, ocurrido en 2004, destruyó buena parte de sus carpinterías. La supervivencia material del conjunto se volvió entonces inseparable de una larga lucha patrimonial. Investigadores, arquitectos, vecinos e instituciones insistieron en que no se trataba únicamente de conservar un edificio aislado: Casa, pabellón de servicio, arroyo, arbolado y extensión del terreno formaban una unidad.",
         ],
         en: [
-          "After the radio station closed in 1977, the property continued to be maintained while Lago Beitía was alive. His death, in 1991, started a long probate process. During those years the House was exposed to neglect, vandalism and two fires; the second, in 2004, destroyed much of its woodwork. The material survival of the site then became inseparable from a long heritage struggle. Researchers, architects, neighbors and institutions insisted that it was not only a matter of preserving an isolated building: the House, the service pavilion, the stream, the trees and the extent of the land formed a single whole.",
+          "After the radio station closed in 1977, the property continued to be looked after while its owner, Lago Beitía, was alive. His death, in 1991, started a long probate process. During those years the House was exposed to neglect, vandalism and two fires; the second, in 2004, destroyed much of its woodwork. The material survival of the site then became inseparable from a long heritage struggle. Researchers, architects, neighbors and institutions insisted that it was not only a matter of preserving an isolated building: the House, the service pavilion, the stream, the trees and the extent of the land formed a single whole.",
         ],
       },
       imagenes: [
         {
           src: "/assets/Cronologia/6.jfif",
+          mitad: true,
+          proporcion: 1.1,
           alt: {
             es: "Interior de la casa tras el incendio de 2004",
             en: "Interior of the house after the 2004 fire",
@@ -137,6 +143,8 @@ export const cronologia = {
         },
         {
           src: "/assets/Cronologia/7.jfif",
+          mitad: true,
+          proporcion: 1.1,
           alt: {
             es: "Ingreso de la casa vandalizado",
             en: "Vandalized entrance of the house",
@@ -156,10 +164,10 @@ export const cronologia = {
       },
       texto: {
         es: [
-          "En 2005 la Municipalidad de General Pueyrredón asumió mediante convenio tareas de tutela, seguridad y saneamiento. El proceso público avanzó en los años siguientes y, en diciembre de 2012, el municipio adquirió la fracción que contenía la vivienda-estudio y el pabellón de servicio, equivalente al 60 % de las dos hectáreas del conjunto, y creó el Museo Casa sobre el Arroyo. Durante 2013 y 2014 continuaron las gestiones destinadas a incorporar el sector restante. A partir de allí se sucedieron tareas de documentación, conservación y puesta en valor, hasta la restauración integral financiada por el Estado nacional, iniciada en 2021 y culminada con la reapertura pública de la Casa en abril de 2023.",
+          "A fin de recuperar este importante bien privado de reconocimiento internacional, en 2005 la Municipalidad de General Pueyrredón asumió tareas de tutela, seguridad y saneamiento. El proceso público avanzó en los años siguientes y, en diciembre de 2012, el municipio adquirió la fracción que contenía la vivienda-estudio y el pabellón de servicio, equivalente al 60 % de las dos hectáreas del conjunto. En 2013 creó el Museo Casa sobre el Arroyo. Durante 2013 y 2014 se incentivaron gestiones destinadas a incorporar el sector restante, aún no incluido. A partir de allí se sucedieron tareas de documentación, conservación y puesta en valor, hasta la restauración integral financiada por el Estado nacional, iniciada en 2021 y culminada con la reapertura pública de la Casa en abril de 2023.",
         ],
         en: [
-          "In 2005 the Municipality of General Pueyrredón took on, through an agreement, tasks of guardianship, security and cleanup. The public process advanced in the following years and, in December 2012, the municipality acquired the portion containing the house-studio and the service pavilion, equivalent to 60% of the two hectares of the site, and created the House Over the Stream Museum. During 2013 and 2014, efforts continued to incorporate the remaining sector. From then on came documentation, conservation and enhancement work, up to the full restoration funded by the national government, begun in 2021 and completed with the public reopening of the House in April 2023.",
+          "In order to recover this important private property of international renown, in 2005 the Municipality of General Pueyrredón took on tasks of guardianship, security and cleanup. The public process advanced in the following years and, in December 2012, the municipality acquired the portion containing the house-studio and the service pavilion, equivalent to 60% of the two hectares of the site. In 2013 it created the House Over the Stream Museum. During 2013 and 2014, efforts were stepped up to incorporate the remaining sector, which was not yet included. From then on came documentation, conservation and enhancement work, up to the full restoration funded by the national government, begun in 2021 and completed with the public reopening of the House in April 2023.",
         ],
       },
       imagenes: [
@@ -173,6 +181,68 @@ export const cronologia = {
             es: "Gestiones para la recuperación patrimonial.",
             en: "Efforts for the recovery of the heritage site.",
           },
+        },
+      ],
+    },
+
+    {
+      titulo: { es: "La familia Williams", en: "The Williams family" },
+      texto: {
+        es: [
+          "La Casa sobre el Arroyo no sólo es una obra de Amancio Williams y Delfina Gálvez Bunge: también es parte de la historia de su familia. Sus ocho hijos, Verónica (1942), Florencia (1944), Inés (1945), Cristóbal (1948), Gloria (1949), Teresa (1950), Pablo (1952) y Claudio (1954), mantuvieron durante décadas un vínculo estrecho con la Casa y con la memoria de sus padres.",
+          "A lo largo del tiempo acompañaron y respaldaron las distintas iniciativas de defensa, conservación y recuperación del conjunto. Su compromiso ayudó a que la historia de la Casa se mantuviera presente y a que su valor siguiera siendo reconocido, aun en los momentos en que su futuro era incierto."
+        ],
+        en: [
+          "The House over the Stream is not only a work by Amancio Williams and Delfina Gálvez Bunge: it is also part of their family's history. Their eight children, Verónica (1942), Florencia (1944), Inés (1945), Cristóbal (1948), Gloria (1949), Teresa (1950), Pablo (1952) and Claudio (1954), kept a close bond with the House and with their parents' memory for decades.",
+          "Over time they supported and backed the different initiatives to defend, conserve and recover the ensemble. Their commitment helped keep the history of the House alive and its value recognized, even at times when its future was uncertain."
+        ],
+      },
+      imagenes: [
+        {
+          src: "/assets/Cronologia/familia-1.jpg",
+          mitad: true,
+          proporcion: 0.8,
+          alt: { es: "Amancio Williams, Delfina Gálvez Bunge y sus hijos", en: "Amancio Williams, Delfina G\u00e1lvez Bunge and their children" },
+          pie: { es: "Amancio Williams, Delfina Gálvez Bunge y sus hijos.", en: "Amancio Williams, Delfina G\u00e1lvez Bunge and their children." },
+        },
+        {
+          src: "/assets/Cronologia/familia-2.jpg",
+          mitad: true,
+          proporcion: 0.8,
+          alt: { es: "Amancio y su madre, Irma Paats", en: "Amancio and his mother, Irma Paats" },
+          pie: { es: "Amancio y su madre, Irma Paats.", en: "Amancio and his mother, Irma Paats." },
+        },
+      ],
+    },
+
+    {
+      titulo: { es: "El Archivo Williams", en: "The Williams Archive" },
+      texto: {
+        es: [
+          "Parte de ese compromiso se expresa en el cuidado del Archivo Williams, que reúne planos, documentos y material de trabajo de Amancio Williams. Claudio Williams dirigió el archivo hasta marzo de 2020, promoviendo y difundiendo la obra y conservando la totalidad del material. Ese trabajo permitió que investigadores como Daniel Merro Johnston y Juan Ignacio Rey Rey, entre otros, estudiaran documentación original para comprender el proyecto y las dificultades técnicas de su construcción.",
+          "En 2018, los hijos de Amancio Williams donaron el archivo al Canadian Centre for Architecture (CCA), y el material llegó a la institución en cuatro envíos durante 2020. Hoy el Archivo Amancio Williams tiene su sede en el CCA, en Montreal, Canadá, donde se conserva y se pone a disposición de investigadores de todo el mundo.",
+          "Desde la Asociación queremos reconocer ese aporte sostenido, que hoy forma parte del camino que hizo posible la recuperación de un legado arquitectónico y cultural que trasciende a la familia y pertenece a toda la comunidad."
+        ],
+        en: [
+          "Part of that commitment is reflected in the care of the Williams Archive, which holds plans, documents and working material by Amancio Williams. Claudio Williams directed the archive until March 2020, promoting and spreading the work and preserving all of the material. That work allowed researchers such as Daniel Merro Johnston and Juan Ignacio Rey Rey, among others, to study original documentation to understand the project and the technical difficulties of its construction.",
+          "In 2018, Amancio Williams's children donated the archive to the Canadian Centre for Architecture (CCA), and the material reached the institution in four shipments during 2020. Today the Amancio Williams Archive is housed at the CCA in Montreal, Canada, where it is preserved and made available to researchers from around the world.",
+          "The Association wishes to recognize that sustained contribution, which is now part of the path that made possible the recovery of an architectural and cultural legacy that goes beyond the family and belongs to the whole community."
+        ],
+      },
+      imagenes: [
+        {
+          src: "/assets/Cronologia/archivo-1.jpg",
+          mitad: true,
+          proporcion: 0.8,
+          alt: { es: "Amancio Williams entre sus dibujos y documentos", en: "Amancio Williams among his drawings and documents" },
+          pie: { es: "Amancio Williams entre sus dibujos y documentos.", en: "Amancio Williams among his drawings and documents." },
+        },
+        {
+          src: "/assets/Cronologia/archivo-2.jpg",
+          mitad: true,
+          proporcion: 0.8,
+          alt: { es: "Carta de Amancio a su padre, Alberto Williams", en: "Letter from Amancio to his father, Alberto Williams" },
+          pie: { es: "Carta de Amancio a su padre, Alberto Williams.", en: "Letter from Amancio to his father, Alberto Williams." },
         },
       ],
     },

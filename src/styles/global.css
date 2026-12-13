@@ -385,16 +385,17 @@ img { max-width: 100%; display: block; }
   left: 3.6vw;
   bottom: 5vh;
   z-index: 2;
-  width: clamp(300px, 24vw, 440px);
+  /* Cartel más chico para no tapar el video */
+  width: clamp(240px, 17vw, 320px);
   max-width: calc(100% - 32px);
-  padding: clamp(24px, 2vw, 38px);
+  padding: clamp(16px, 1.3vw, 24px);
   background: #fff;
   color: #000;
   font-family: "Poppins", "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
 .welcome-card h2 {
-  margin: 0 0 clamp(14px, 1.3vw, 24px);
-  font-size: clamp(1.45rem, 1.85vw, 2.15rem);
+  margin: 0 0 clamp(10px, 0.9vw, 16px);
+  font-size: clamp(1.1rem, 1.35vw, 1.55rem);
   line-height: 1.25;
   font-weight: 500;
 }
@@ -409,10 +410,10 @@ img { max-width: 100%; display: block; }
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  padding: clamp(13px, 1vw, 18px) clamp(18px, 1.4vw, 26px);
+  padding: clamp(9px, 0.7vw, 13px) clamp(14px, 1.1vw, 20px);
   background: #000;
   color: #fff;
-  font-size: clamp(1rem, 1.15vw, 1.3rem);
+  font-size: clamp(0.9rem, 0.95vw, 1.1rem);
   font-weight: 500;
   text-decoration: none;
 }

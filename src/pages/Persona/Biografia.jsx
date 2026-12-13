@@ -31,11 +31,10 @@ export default function Biografia({ persona, bio }) {
             className={styles.hero}
             src={bio.hero.src}
             alt={bio.hero.alt?.[lang] ?? persona.nombre}
-            style={
-              bio.hero.posicion
-                ? { objectPosition: bio.hero.posicion }
-                : undefined
-            }
+            style={{
+              ...(bio.hero.posicion && { objectPosition: bio.hero.posicion }),
+              ...(bio.hero.alto && { maxHeight: bio.hero.alto }),
+            }}
           />
         ))}
 
@@ -98,6 +97,8 @@ export default function Biografia({ persona, bio }) {
                               ? {
                                   aspectRatio: img.proporcion,
                                   objectPosition: img.posicion,
+                                  // ajuste "contain": la imagen entra entera en el recuadro
+                                  ...(img.ajuste === "contain" && { objectFit: "contain" }),
                                 }
                               : undefined
                           }

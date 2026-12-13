@@ -142,6 +142,7 @@ export default function PaginaContenido({ pagina }) {
         {pagina.secciones.map((seccion, i) => (
           <section
             key={i}
+            id={seccion.id}
             className={`${styles.seccion} ${seccion.separar ? styles.separada : ""}`}
           >
             {seccion.titulo && <h2 className={styles.h2}>{seccion.titulo[lang]}</h2>}

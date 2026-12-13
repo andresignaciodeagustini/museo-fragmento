@@ -11,6 +11,8 @@ const MAPS_URL =
   "https://www.google.com/maps/search/?api=1&query=Quintana+3998+Mar+del+Plata";
 const ARCHIVO_URL = "https://monoambiente.com.ar/amanciowilliams/";
 const MUNICIPALIDAD_URL = "https://www.mardelplata.gob.ar";
+// Página oficial donde se publican los horarios y reservas (cambian seguido)
+const HORARIOS_URL = "https://www.turismomardelplata.gob.ar";
 const DONAR_PATH = "/entradas"; // TODO: página real de donaciones
 const DEV_LOGO = "/assets/logo-empresa.png";
 
@@ -144,6 +146,16 @@ export default function Footer() {
               {f.horariosTitulo}
             </h3>
             <p className="footer__text">{f.horarios}</p>
+            <a
+              href={HORARIOS_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="footer__maps"
+            >
+              <ClockIcon />
+              <span>{f.horariosBoton}</span>
+              <ExternalArrow />
+            </a>
             <p className="footer__text">{f.visitas}</p>
           </div>
 
@@ -174,7 +186,7 @@ export default function Footer() {
             <Link to="/historia/cronologia" className="footer__link">{f.cronologia}</Link>
             <Link to="/historia/galeria" className="footer__link">{f.galeria}</Link>
             <Link to="/historia" className="footer__link">{f.personalidades}</Link>
-            <Link to="/quienes-somos" className="footer__link">{f.quienesSomos}</Link>
+            <Link to="/asociacion" className="footer__link">{f.quienesSomos}</Link>
 
             <h3 className="footer__title footer__title--gap">{f.enlacesTitulo}</h3>
             <a href={ARCHIVO_URL} target="_blank" rel="noopener noreferrer" className="footer__link footer__link--ext">
@@ -188,7 +200,7 @@ export default function Footer() {
           <div className="footer__col">
             <h3 className="footer__title">{f.agradTitulo}</h3>
             <p className="footer__text">{f.agradTexto}</p>
-            <Link to="/asociacion/padrinazgos" className="footer__link footer__link--ext footer__link--gap">
+            <Link to="/asociacion" className="footer__link footer__link--ext footer__link--gap">
               {f.conoce} <ExternalArrow />
             </Link>
           </div>

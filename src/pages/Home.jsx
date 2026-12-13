@@ -4,8 +4,8 @@ import { useLanguage } from "../context/LanguageContext.jsx";
 import personas from "../data/personas.js";
 import Carousel from "../components/Carousel.jsx";
 
-// TODO: reemplazar por la página real de "Sumate a la AACASA".
-const SUMATE_PATH = "/asociacion/socios";
+// "Sumate a la AACASA" lleva al apartado Socios de la página La Asociación.
+const SUMATE_PATH = "/asociacion#socios";
 
 // Orden en que aparecen las personalidades dentro de "La Casa"
 const ORDEN = ["alberto", "amancio", "delfina"];
@@ -135,7 +135,6 @@ export default function Home() {
 
         <div className="welcome-card">
           <h2>{t.bienvenida.titulo}</h2>
-          <p>{t.bienvenida.texto}</p>
           <Link to="/inmersiva/audioguias" className="welcome-card__btn">
             <span>{t.bienvenida.boton}</span>
             <svg
@@ -254,29 +253,10 @@ export default function Home() {
         <h2 className="home-block__title">{t.asociacion.titulo}</h2>
         <Carousel label={t.asociacion.titulo}>
           <Tile
-            to="/centro/laboratorio"
-            img="/assets/centro.jpg"
-            title={t.asociacion.centro.titulo}
-            sub={t.asociacion.centro.sub}
-            text={t.asociacion.centro.texto}
-          />
-          <Tile
             to="/inmersiva/audioguias"
             img="/assets/inmersiva.JPG"
             title={t.asociacion.inmersiva.titulo}
             text={t.asociacion.inmersiva.texto}
-          />
-          <Tile
-            to="/agenda/eventos"
-            img="/assets/agenda.jpg"
-            title={t.asociacion.agenda.titulo}
-            text={t.asociacion.agenda.texto}
-          />
-          <Tile
-            to="/inmersiva/gemelo-digital"
-            img="/assets/software.png"
-            title={t.asociacion.software.titulo}
-            text={t.asociacion.software.texto}
           />
         </Carousel>
       </section>

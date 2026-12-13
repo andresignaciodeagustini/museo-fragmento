@@ -43,7 +43,9 @@
 .seccion {
   display: grid;
   grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
-  align-items: start;
+  /* Centrado vertical: texto e imágenes quedan parejos y no se forman
+     grandes espacios en blanco debajo de la columna más corta */
+  align-items: center;
   gap: clamp(24px, 4vw, 56px);
   padding: 36px 0;
   border-bottom: 1px solid #d9d9d9;
@@ -112,9 +114,21 @@
   line-height: 1.55;
 }
 
+/* Estilo "tabloide": una sección con fotos a la derecha, la siguiente a la izquierda */
+.seccion:nth-child(even) {
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+}
+.seccion:nth-child(even) .imagenes {
+  order: -1;
+}
+
 /* ---------- Mobile ---------- */
 @media (max-width: 760px) {
-  .seccion {
+  .seccion,
+  .seccion:nth-child(even) {
     grid-template-columns: 1fr;
+  }
+  .seccion:nth-child(even) .imagenes {
+    order: 0;
   }
 }

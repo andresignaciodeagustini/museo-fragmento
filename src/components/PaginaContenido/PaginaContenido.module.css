@@ -237,3 +237,8 @@
     order: 0;
   }
 }
+
+/* Secciones con ancla (/asociacion#socios): dejan aire arriba al saltar */
+.seccion[id] {
+  scroll-margin-top: 24px;
+}

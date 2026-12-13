@@ -232,3 +232,26 @@
     gap: 20px 12px;
   }
 }
+/* ---------- Grupos de fotos ---------- */
+.grupo + .grupo {
+  margin-top: 48px;
+  padding-top: 32px;
+  border-top: 1px solid #d9d9d9;
+}
+.grupoTitulo {
+  margin: 0 0 20px;
+  font-size: clamp(1.4rem, 2.6vw, 1.9rem);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+/* Miniaturas verticales (fotos 4:5) y fotos que se ven enteras (planos, cartas) */
+.thumbVertical {
+  aspect-ratio: 4 / 5;
+}
+.thumbEntera {
+  background: #fff;
+}
+.thumbEntera img {
+  object-fit: contain;
+}
