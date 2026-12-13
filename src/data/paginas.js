@@ -28,7 +28,10 @@ const QUIENES = {
    QUIÉNES SOMOS
    ===================================================================== */
 const quienesSomos = {
-  hero: foto("Integrantes de AACASA en la Casa sobre el Arroyo", "AACASA members at the House over the Stream", "quienes-hero.jpg"),
+  hero: {
+    ...foto("Integrantes de AACASA en la Casa sobre el Arroyo", "AACASA members at the House over the Stream", "quienes-hero.jpg"),
+    posicion: "center 12%", // encuadre arriba para que no se corten las cabezas
+  },
   migas: [],
   titulo: { es: "Quiénes somos", en: "About us" },
   subtitulo: {
