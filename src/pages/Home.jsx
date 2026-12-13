@@ -2,10 +2,11 @@ import { useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { useLanguage } from "../context/LanguageContext.jsx";
 import personas from "../data/personas.js";
-import Carousel from "../components/Carousel.jsx";
 
 // "Sumate a la AACASA" lleva al apartado Socios de la página La Asociación.
 const SUMATE_PATH = "/asociacion#socios";
+// TODO: página real de donaciones (mismo destino que el botón Donar del pie)
+const DONAR_PATH = "/entradas";
 
 // Orden en que aparecen las personalidades dentro de "La Casa"
 const ORDEN = ["alberto", "amancio", "delfina"];
@@ -251,14 +252,33 @@ export default function Home() {
       {/* ---------- La Asociación ---------- */}
       <section className="home-wrap home-block home-block--last">
         <h2 className="home-block__title">{t.asociacion.titulo}</h2>
-        <Carousel label={t.asociacion.titulo}>
+        {/* Tarjetas fijas (sin carrusel): presentan la Asociación y llevan a lo principal */}
+        <div className="home-grid home-grid--4">
+          <Tile
+            to="/asociacion"
+            img="/assets/paginas/quienes-hero.jpg"
+            title={t.asociacion.quienes.titulo}
+            text={t.asociacion.quienes.texto}
+          />
+          <Tile
+            to="/asociacion#socios"
+            img="/assets/paginas/quienes-encuentro-parque.jpg"
+            title={t.asociacion.socios.titulo}
+            text={t.asociacion.socios.texto}
+          />
           <Tile
             to="/inmersiva/audioguias"
             img="/assets/inmersiva.JPG"
             title={t.asociacion.inmersiva.titulo}
             text={t.asociacion.inmersiva.texto}
           />
-        </Carousel>
+          <Tile
+            to={DONAR_PATH}
+            img="/assets/paginas/museo-hero-casa.jpg"
+            title={t.asociacion.donar.titulo}
+            text={t.asociacion.donar.texto}
+          />
+        </div>
       </section>
     </div>
   );

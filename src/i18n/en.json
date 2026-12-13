@@ -88,6 +88,18 @@
     "software": {
       "titulo": "3D Digital Twin",
       "texto": "Digital tools to explore the house remotely."
+    },
+    "quienes": {
+      "titulo": "About us",
+      "texto": "Meet the Association."
+    },
+    "socios": {
+      "titulo": "Become a member",
+      "texto": "Help preserve the House."
+    },
+    "donar": {
+      "titulo": "Donate",
+      "texto": "Your support protects this heritage."
     }
   },
   "galeria": {

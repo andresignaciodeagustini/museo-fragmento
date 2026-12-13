@@ -682,6 +682,7 @@ img { max-width: 100%; display: block; }
   padding: 0 46px; /* mismo margen que el carrusel de La Asociación */
 }
 .home-grid .tile { flex: none; }
+.home-grid--4 { grid-template-columns: repeat(4, 1fr); }
 
 /* ---------- Tarjetas de los carruseles ---------- */
 .tile {
@@ -761,12 +762,14 @@ img { max-width: 100%; display: block; }
 
   .carousel__stage { padding: 0 36px; }
   .home-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; padding: 0; }
+  .home-grid--4 { grid-template-columns: repeat(2, 1fr); }
   .carousel__arrow { width: 30px; height: 30px; }
   .carousel__track,
   .carousel__track:has(.tile__text p) { --per: 2; }
 }
 @media (max-width: 480px) {
   .home-grid { grid-template-columns: 1fr; }
+  .home-grid--4 { grid-template-columns: 1fr; }
   .carousel__track,
   .carousel__track:has(.tile__text p) { --per: 1; }
 }

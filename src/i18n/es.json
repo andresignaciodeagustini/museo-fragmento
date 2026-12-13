@@ -88,6 +88,18 @@
     "software": {
       "titulo": "Gemelo Digital 3D",
       "texto": "Herramientas digitales para explorar la casa a distancia."
+    },
+    "quienes": {
+      "titulo": "Quiénes somos",
+      "texto": "Conocé a la Asociación."
+    },
+    "socios": {
+      "titulo": "Sumate como socio",
+      "texto": "Acompañá la preservación de la Casa."
+    },
+    "donar": {
+      "titulo": "Doná",
+      "texto": "Tu aporte cuida este patrimonio."
     }
   },
   "galeria": {
