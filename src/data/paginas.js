@@ -490,43 +490,54 @@ const investigaciones = {
         "Juan Ignacio Rey Rey is co-author, with Daniel Merro Johnston, of La estructura de la Casa sobre el Arroyo (The structure of the House over the Stream), a study presented in 2013. It analyzes the structural design of the house and reviews documents from the Williams Archive to explain the technical difficulties that arose during construction, including the geometric deviations that led to part of the structure being demolished and rebuilt."
       ]
     ),
+  ],
+};
 
-    // Los hijos de Amancio Williams y Delfina Gálvez Bunge
+/* =====================================================================
+   LOS HIJOS DE AMANCIO WILLIAMS Y DELFINA GÁLVEZ BUNGE
+   (Personajes clave, última tarjeta)
+   ===================================================================== */
+const familiaWilliams = {
+  // La foto de la familia es vertical: en la franja de arriba se cortaban las caras.
+  // Arriba va la Casa y la foto de la familia se ve entera al lado del texto.
+  hero: {
+    ...foto("La Casa sobre el Arroyo", "The House over the Stream", "museo-hero-casa.jpg"),
+    posicion: "center 45%",
+  },
+  migas: [LA_CASA],
+  titulo: {
+    es: "Los hijos de Amancio Williams y Delfina Gálvez Bunge",
+    en: "The children of Amancio Williams and Delfina Gálvez Bunge",
+  },
+  subtitulo: { es: "La familia Williams", en: "The Williams family" },
+  secciones: [
     {
-      separar: true,
-      titulo: {
-        es: "Los hijos de Amancio Williams y Delfina Gálvez Bunge",
-        en: "The children of Amancio Williams and Delfina Gálvez Bunge",
-      },
       bloques: [
         {
           lado: "izquierda",
-          texto: {
-            es: [
-        "Amancio Williams y Delfina Gálvez Bunge tuvieron ocho hijos: Verónica, Florencia, Inés, Cristóbal, Gloria, Teresa, Pablo y Claudio. Criados en un entorno familiar atravesado por la arquitectura, la música y las letras, varios de ellos participaron activamente en la continuidad y difusión del legado de sus padres.",
-        "Su compromiso fue especialmente significativo en la preservación de la Casa sobre el Arroyo. A través del resguardo y la puesta en valor del archivo profesional, la recuperación de documentación histórica y el acompañamiento de las iniciativas de restauración, contribuyeron a conservar la memoria y la integridad de esta obra emblemática."
-      ],
-            en: [
-        "Amancio Williams and Delfina Gálvez Bunge had eight children: Verónica, Florencia, Inés, Cristóbal, Gloria, Teresa, Pablo and Claudio. Raised in a family shaped by architecture, music and literature, several of them took an active part in continuing and spreading their parents' legacy.",
-        "Their commitment was especially significant in the preservation of the House over the Stream. By safeguarding and promoting the professional archive, recovering historical documentation and supporting the restoration initiatives, they helped preserve the memory and integrity of this emblematic work."
-      ],
-          },
           imagen: {
             ...foto(
               "Amancio Williams, Delfina Gálvez Bunge y sus hijos",
               "Amancio Williams, Delfina Gálvez Bunge and their children",
               "hijos-williams.jpg"
             ),
-            entera: true,
+            proporcion: 0.75, // su formato real: se ve completa, sin recortar ninguna cara
           },
-        },
-        { texto: { es: [
+          texto: {
+            es: [
+        "Amancio Williams y Delfina Gálvez Bunge tuvieron ocho hijos: Verónica, Florencia, Inés, Cristóbal, Gloria, Teresa, Pablo y Claudio. Criados en un entorno familiar atravesado por la arquitectura, la música y las letras, varios de ellos participaron activamente en la continuidad y difusión del legado de sus padres.",
+        "Su compromiso fue especialmente significativo en la preservación de la Casa sobre el Arroyo. A través del resguardo y la puesta en valor del archivo profesional, la recuperación de documentación histórica y el acompañamiento de las iniciativas de restauración, contribuyeron a conservar la memoria y la integridad de esta obra emblemática.",
         "Entre sus aportes se destaca el trabajo de Claudio Williams en la organización y difusión del Archivo Amancio Williams, así como la colaboración de la familia mediante planos y documentos fundamentales para orientar la recuperación de la casa y su parque.",
         "Su participación permitió fortalecer la transmisión de un patrimonio arquitectónico y cultural que hoy vuelve a abrirse a la comunidad y al mundo."
-      ], en: [
+      ],
+            en: [
+        "Amancio Williams and Delfina Gálvez Bunge had eight children: Verónica, Florencia, Inés, Cristóbal, Gloria, Teresa, Pablo and Claudio. Raised in a family shaped by architecture, music and literature, several of them took an active part in continuing and spreading their parents' legacy.",
+        "Their commitment was especially significant in the preservation of the House over the Stream. By safeguarding and promoting the professional archive, recovering historical documentation and supporting the restoration initiatives, they helped preserve the memory and integrity of this emblematic work.",
         "Their contributions include Claudio Williams's work organizing and promoting the Amancio Williams Archive, as well as the family's collaboration through plans and documents that were essential to guide the recovery of the house and its park.",
         "Their involvement helped pass on an architectural and cultural heritage that is once again open to the community and the world."
-      ] } },
+      ],
+          },
+        },
       ],
     },
   ],
@@ -583,6 +594,7 @@ const asociacion = {
 
 const paginas = {
   asociacion,
+  familiaWilliams,
   quienesSomos,
   comisionDirectiva,
   museoSitio,

@@ -53,6 +53,7 @@ export default function App() {
           {/* Páginas institucionales (contenido en src/data/paginas.js) */}
           <Route path="/historia/museo-de-sitio" element={<PaginaContenido pagina={paginas.museoSitio} />} />
           <Route path="/historia/investigaciones" element={<PaginaContenido pagina={paginas.investigaciones} />} />
+          <Route path="/historia/familia-williams" element={<PaginaContenido pagina={paginas.familiaWilliams} />} />
 
           {/* Secciones padre: redirigen a su primera subpágina */}
           <Route path="/centro" element={<Navigate to="/centro/laboratorio" replace />} />

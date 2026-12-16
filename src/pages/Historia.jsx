@@ -27,6 +27,11 @@ const posicion = (p) => {
   return i === -1 ? 99 : i;
 };
 
+const FAMILIA = {
+  titulo: { es: "Los hijos de Amancio y Delfina", en: "Amancio and Delfina's children" },
+  sub: { es: "Familia Williams", en: "The Williams family" },
+};
+
 function Flecha() {
   return (
     <svg className={styles.flecha} viewBox="0 0 24 24" aria-hidden="true">
@@ -83,6 +88,13 @@ export default function Historia() {
             sub={p.rol[lang].replace(". ", " · ")}
           />
         ))}
+        {/* Última tarjeta: los ocho hijos de Amancio y Delfina */}
+        <Tarjeta
+          to="/historia/familia-williams"
+          img="/assets/paginas/hijos-williams.jpg"
+          titulo={FAMILIA.titulo[lang]}
+          sub={FAMILIA.sub[lang]}
+        />
       </section>
     </div>
   );

@@ -14,6 +14,7 @@ const INICIO = { es: "Inicio", en: "Home" };
 
 // img.entera = true: la foto se ve completa, sin recorte (retratos).
 // img.chica = true: la foto se muestra más chica y centrada en su columna.
+// img.proporcion = ancho/alto de la foto: llena la columna sin recortarse.
 // Se pega al borde exterior según el lado del bloque.
 function Imagen({ img, lang, className, lado }) {
   if (img?.src) {
@@ -27,7 +28,11 @@ function Imagen({ img, lang, className, lado }) {
           src={img.src}
           alt={img.alt?.[lang] ?? ""}
           loading="lazy"
-          style={posicion ? { objectPosition: posicion } : undefined}
+          style={{
+            ...(posicion && { objectPosition: posicion }),
+            // proporcion: la foto llena la columna con su propio formato (sin recorte)
+            ...(img.proporcion && { aspectRatio: img.proporcion }),
+          }}
         />
         {img.pie && <figcaption className={styles.pie}>{img.pie[lang]}</figcaption>}
       </figure>
