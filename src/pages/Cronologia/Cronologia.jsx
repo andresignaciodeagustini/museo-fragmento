@@ -8,6 +8,14 @@ const LABELS = {
   en: { inicio: "Home", historia: "History" },
 };
 
+// Ancho de la fila de fotos: con pocas fotos (o muy verticales) la fila no
+// ocupa todo el ancho, así no quedan fotos gigantes. La fila va centrada.
+const PROPORCION_FILA = 3.2;
+function anchoFila(imagenes) {
+  const total = imagenes.reduce((acc, img) => acc + (img.proporcion ?? 1.3), 0);
+  return Math.min(100, (total / PROPORCION_FILA) * 100);
+}
+
 export default function Cronologia() {
   const { lang } = useLanguage();
   const labels = LABELS[lang] ?? LABELS.es;
@@ -29,34 +37,28 @@ export default function Cronologia() {
         <div className={styles.secciones}>
           {secciones.map((s, i) => (
             <section key={i} className={styles.seccion}>
-              <div className={styles.texto}>
-                <h2>{s.titulo[lang]}</h2>
-                {s.texto[lang].map((parrafo, j) => (
-                  <p key={j}>{parrafo}</p>
-                ))}
-              </div>
+              <h2 className={styles.h2}>{s.titulo[lang]}</h2>
 
-              <div className={styles.imagenes}>
+              {/* Fotos en fila, todas a la misma altura; el ancho de cada una
+                  sale de su proporción, así no se deforman ni dejan huecos */}
+              <div
+                className={styles.imagenes}
+                style={{ width: `${anchoFila(s.imagenes)}%` }}
+              >
                 {s.imagenes.map((img, k) => (
                   <figure
                     key={k}
-                    className={`${styles.figura} ${
-                      img.mitad ? styles.mitad : ""
-                    }`}
+                    className={styles.figura}
+                    style={{ flex: `${img.proporcion ?? 1.3} 1 0` }}
                   >
                     <img
                       src={img.src}
                       alt={img.alt?.[lang] ?? ""}
                       loading="lazy"
-                      style={
-                        img.proporcion
-                          ? {
-                              aspectRatio: img.proporcion,
-                              objectFit: "cover",
-                              objectPosition: img.posicion,
-                            }
-                          : undefined
-                      }
+                      style={{
+                        aspectRatio: img.proporcion ?? 1.3,
+                        objectPosition: img.posicion,
+                      }}
                     />
                     {img.pie && (
                       <figcaption className={styles.pie}>
@@ -64,6 +66,12 @@ export default function Cronologia() {
                       </figcaption>
                     )}
                   </figure>
+                ))}
+              </div>
+
+              <div className={styles.texto}>
+                {s.texto[lang].map((parrafo, j) => (
+                  <p key={j}>{parrafo}</p>
                 ))}
               </div>
             </section>

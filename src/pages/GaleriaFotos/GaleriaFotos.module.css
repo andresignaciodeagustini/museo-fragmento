@@ -245,13 +245,66 @@
   line-height: 1.15;
 }
 
-/* Miniaturas verticales (fotos 4:5) y fotos que se ven enteras (planos, cartas) */
-.thumbVertical {
-  aspect-ratio: 4 / 5;
-}
+/* Fotos que se ven enteras en la miniatura (planos, cartas, documentos) */
 .thumbEntera {
   background: #fff;
 }
 .thumbEntera img {
   object-fit: contain;
+}
+
+/* Miniaturas cuadradas: sirven igual para fotos verticales y horizontales */
+.grid .thumb {
+  aspect-ratio: 1 / 1;
+}
+
+/* ---------- Foto ampliada ---------- */
+.ampliada {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4vh 4vw;
+  background: rgba(0, 0, 0, 0.88);
+  cursor: zoom-out;
+}
+.ampliada figure {
+  margin: 0;
+  max-width: 100%;
+  max-height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: default;
+}
+.ampliada img {
+  display: block;
+  max-width: 92vw;
+  max-height: 82vh;
+  object-fit: contain;
+}
+.ampliada figcaption {
+  margin-top: 12px;
+  color: #fff;
+  font-size: 1rem;
+  text-align: center;
+}
+.cerrar {
+  position: absolute;
+  top: 16px;
+  right: 20px;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  font-size: 1.8rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.cerrar:hover {
+  background: rgba(255, 255, 255, 0.3);
 }

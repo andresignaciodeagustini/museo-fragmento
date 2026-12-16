@@ -24,9 +24,6 @@ const provisorias = [
   ["/inmersiva/accesibilidad", "accesibilidad"],
   ["/agenda/eventos", "eventos"],
   ["/agenda/noticias", "noticias"],
-  ["/contacto/escribinos", "escribinos"],
-  ["/contacto/experiencia", "experiencia"],
-  ["/contacto/redes", "redes"],
 ];
 
 export default function App() {
@@ -61,7 +58,8 @@ export default function App() {
           <Route path="/centro" element={<Navigate to="/centro/laboratorio" replace />} />
           <Route path="/inmersiva" element={<Navigate to="/inmersiva/audioguias" replace />} />
           <Route path="/agenda" element={<Navigate to="/agenda/eventos" replace />} />
-          <Route path="/contacto" element={<Navigate to="/contacto/escribinos" replace />} />
+          {/* Contacto vive en el pie de página */}
+          <Route path="/contacto/*" element={<Navigate to="/#contacto" replace />} />
 
           {/* Páginas provisorias */}
           {provisorias.map(([path, key]) => (

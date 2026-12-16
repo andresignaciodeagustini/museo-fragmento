@@ -2,8 +2,8 @@
 //
 // Cada imagen: { src, alt, pie, mitad, proporcion, posicion }
 //   pie        = { es, en } texto chico debajo de la imagen
-//   mitad      = true → la imagen ocupa la mitad del ancho (dos imágenes seguidas quedan lado a lado)
-//   proporcion = ancho / alto del recuadro (opcional; si no se pone, se ve la imagen completa)
+//   proporcion = ancho / alto de la foto en la fila (las fotos de una sección van en fila,
+//                todas a la misma altura; si es menor que la real, la foto se recorta un poco)
 //   posicion   = encuadre del recorte cuando hay proporción ("center 30%")
 //
 // La última entrada (cierre) es un bloque de solo texto, sin imágenes.
@@ -30,8 +30,7 @@ export const cronologia = {
       imagenes: [
         {
           src: "/assets/Cronologia/1.jfif",
-          mitad: true,
-          proporcion: 1,
+          proporcion: 1.0,
           alt: {
             es: "Cartel de obra con los nombres de Amancio Williams y Delfina G. Williams",
             en: "Construction sign with the names of Amancio Williams and Delfina G. Williams",
@@ -39,20 +38,6 @@ export const cronologia = {
           pie: {
             es: "Cartel de obra. Amancio Williams y Delfina G. Williams.",
             en: "Construction sign. Amancio Williams and Delfina G. Williams.",
-          },
-        },
-        {
-          src: "/assets/Cronologia/2.jpg",
-          mitad: true,
-          proporcion: 1,
-          posicion: "center 40%",
-          alt: {
-            es: "Amancio Williams durante la construcción de la losa",
-            en: "Amancio Williams during the construction of the slab",
-          },
-          pie: {
-            es: "Amancio Williams durante la construcción de la losa.",
-            en: "Amancio Williams during the construction of the slab.",
           },
         },
         {
@@ -66,6 +51,19 @@ export const cronologia = {
           pie: {
             es: "Excavación de cimientos.",
             en: "Excavation of the foundations.",
+          },
+        },
+        {
+          src: "/assets/Cronologia/2.jpg",
+          proporcion: 0.8,
+          posicion: "center 40%",
+          alt: {
+            es: "Amancio Williams durante la construcción de la losa",
+            en: "Amancio Williams during the construction of the slab",
+          },
+          pie: {
+            es: "Amancio Williams durante la construcción de la losa.",
+            en: "Amancio Williams during the construction of the slab.",
           },
         },
       ],
@@ -87,8 +85,7 @@ export const cronologia = {
       imagenes: [
         {
           src: "/assets/Cronologia/4.png",
-          mitad: true,
-          proporcion: 1.1,
+          proporcion: 1.72,
           alt: {
             es: "Interior de la casa con el estudio musical y el comedor",
             en: "Interior of the house with the music studio and the dining room",
@@ -100,8 +97,7 @@ export const cronologia = {
         },
         {
           src: "/assets/Cronologia/5.png",
-          mitad: true,
-          proporcion: 1.1,
+          proporcion: 1.45,
           alt: {
             es: "Terraza de la cubierta de la casa",
             en: "Terrace on the roof of the house",
@@ -130,8 +126,7 @@ export const cronologia = {
       imagenes: [
         {
           src: "/assets/Cronologia/6.jfif",
-          mitad: true,
-          proporcion: 1.1,
+          proporcion: 1.52,
           alt: {
             es: "Interior de la casa tras el incendio de 2004",
             en: "Interior of the house after the 2004 fire",
@@ -143,8 +138,7 @@ export const cronologia = {
         },
         {
           src: "/assets/Cronologia/7.jfif",
-          mitad: true,
-          proporcion: 1.1,
+          proporcion: 0.78,
           alt: {
             es: "Ingreso de la casa vandalizado",
             en: "Vandalized entrance of the house",
@@ -173,6 +167,7 @@ export const cronologia = {
       imagenes: [
         {
           src: "/assets/Cronologia/8.jfif",
+          proporcion: 1.78,
           alt: {
             es: "Firma de un convenio frente a la Casa sobre el Arroyo",
             en: "Signing of an agreement in front of the House Over the Stream",
@@ -200,15 +195,13 @@ export const cronologia = {
       imagenes: [
         {
           src: "/assets/Cronologia/familia-1.jpg",
-          mitad: true,
-          proporcion: 0.8,
+          proporcion: 1.0,
           alt: { es: "Amancio Williams, Delfina Gálvez Bunge y sus hijos", en: "Amancio Williams, Delfina G\u00e1lvez Bunge and their children" },
           pie: { es: "Amancio Williams, Delfina Gálvez Bunge y sus hijos.", en: "Amancio Williams, Delfina G\u00e1lvez Bunge and their children." },
         },
         {
           src: "/assets/Cronologia/familia-2.jpg",
-          mitad: true,
-          proporcion: 0.8,
+          proporcion: 1.0,
           alt: { es: "Amancio y su madre, Irma Paats", en: "Amancio and his mother, Irma Paats" },
           pie: { es: "Amancio y su madre, Irma Paats.", en: "Amancio and his mother, Irma Paats." },
         },
@@ -232,15 +225,13 @@ export const cronologia = {
       imagenes: [
         {
           src: "/assets/Cronologia/archivo-1.jpg",
-          mitad: true,
           proporcion: 0.8,
           alt: { es: "Amancio Williams entre sus dibujos y documentos", en: "Amancio Williams among his drawings and documents" },
           pie: { es: "Amancio Williams entre sus dibujos y documentos.", en: "Amancio Williams among his drawings and documents." },
         },
         {
           src: "/assets/Cronologia/archivo-2.jpg",
-          mitad: true,
-          proporcion: 0.8,
+          proporcion: 0.83,
           alt: { es: "Carta de Amancio a su padre, Alberto Williams", en: "Letter from Amancio to his father, Alberto Williams" },
           pie: { es: "Carta de Amancio a su padre, Alberto Williams.", en: "Letter from Amancio to his father, Alberto Williams." },
         },

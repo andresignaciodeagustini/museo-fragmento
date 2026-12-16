@@ -50,7 +50,7 @@ const quienesSomos = {
               "The Friends of the House over the Stream Association (AACASA) is a non-profit civil association made up of citizens committed to the preservation, enhancement and promotion of one of the most significant architectural and landscape ensembles in Argentina. We are united by the conviction that the House over the Stream is an exceptional heritage site, whose importance goes beyond the limits of Mar del Plata and forms part of the cultural legacy of international modern architecture.",
             ],
           },
-          imagen: foto("Visita guiada en el parque de la Casa", "Guided tour in the park of the House", "quienes-visita-parque.jpg"),
+          imagen: { ...foto("Visita guiada en el parque de la Casa", "Guided tour in the park of the House", "quienes-visita-parque.jpg"), chica: true }, // foto de baja resolución: más chica y centrada
         },
       ],
     },
@@ -66,7 +66,7 @@ const quienesSomos = {
               "Our Association was founded in 2012, at the same time as the Municipality of General Pueyrredon acquired the property and the Casa del Puente Museum was created. Since then, we have supported the recovery and enhancement of this ensemble, encouraging active public participation in its protection. We believe that conserving heritage does not only mean preserving a building, but also recognizing its history, understanding its meaning and ensuring that its values can be passed on to future generations.",
             ],
           },
-          imagen: foto("Visitantes en el interior de la Casa", "Visitors inside the House", "quienes-galeria-visitantes.jpg"),
+          imagen: { ...foto("Visitantes en el interior de la Casa", "Visitors inside the House", "quienes-galeria-visitantes.jpg"), chica: true }, // foto de baja resolución: más chica y centrada
         },
       ],
     },
@@ -131,9 +131,11 @@ const comisionDirectiva = {
           texto: {
             es: [
               "La Asociación Amigos Casa sobre el Arroyo (AACASA) está organizada como una asociación civil sin fines de lucro, cuya actividad se sostiene mediante el compromiso voluntario de sus integrantes. Su Comisión Directiva reúne a personas de distintas trayectorias profesionales y culturales que comparten el propósito de acompañar la preservación, investigación, valorización y difusión de la Casa sobre el Arroyo y su entorno natural.",
+              "La Comisión Directiva constituye el espacio de conducción institucional de la Asociación. Desde allí se coordinan iniciativas, se promueve la participación de los socios y se impulsan vínculos con organismos públicos, instituciones educativas, entidades culturales, profesionales y organizaciones de la sociedad civil. Esta tarea colectiva permite acompañar al Museo Casa sobre el Arroyo y desarrollar acciones destinadas a fortalecer su presencia en la vida cultural y comunitaria de Mar del Plata.",
             ],
             en: [
               "The Friends of the House over the Stream Association (AACASA) is organized as a non-profit civil association whose activity is sustained by the volunteer commitment of its members. Its Board of Directors brings together people with different professional and cultural backgrounds who share the goal of supporting the preservation, research, enhancement and promotion of the House over the Stream and its natural surroundings.",
+              "The Board of Directors is the Association's governing body. From there, initiatives are coordinated, member participation is encouraged and ties are built with public agencies, educational institutions, cultural organizations, professionals and civil society groups. This collective work makes it possible to support the House over the Stream Museum and carry out actions that strengthen its presence in the cultural and community life of Mar del Plata.",
             ],
           },
           imagen: foto("Recorrido por el exterior de la Casa", "Tour of the exterior of the House", "comision-servicio.jpg"),
@@ -141,11 +143,9 @@ const comisionDirectiva = {
         {
           texto: {
             es: [
-              "La Comisión Directiva constituye el espacio de conducción institucional de la Asociación. Desde allí se coordinan iniciativas, se promueve la participación de los socios y se impulsan vínculos con organismos públicos, instituciones educativas, entidades culturales, profesionales y organizaciones de la sociedad civil. Esta tarea colectiva permite acompañar al Museo Casa sobre el Arroyo y desarrollar acciones destinadas a fortalecer su presencia en la vida cultural y comunitaria de Mar del Plata.",
               "La organización de AACASA se fundamenta en el trabajo colaborativo, la participación ciudadana y el compromiso con la conservación patrimonial. Sus integrantes aportan conocimientos, experiencias y tiempo para contribuir al desarrollo de proyectos culturales, educativos y de difusión, así como a la construcción de alianzas que favorezcan la continuidad y proyección de la Asociación.",
             ],
             en: [
-              "The Board of Directors is the Association's governing body. From there, initiatives are coordinated, member participation is encouraged and ties are built with public agencies, educational institutions, cultural organizations, professionals and civil society groups. This collective work makes it possible to support the House over the Stream Museum and carry out actions that strengthen its presence in the cultural and community life of Mar del Plata.",
               "AACASA's organization is founded on collaborative work, citizen participation and a commitment to heritage conservation. Its members contribute knowledge, experience and time to develop cultural, educational and outreach projects, and to build partnerships that support the Association's continuity and growth.",
             ],
           },
@@ -241,9 +241,11 @@ const museoSitio = {
           texto: {
             es: [
               "Un Museo de Sitio es un espacio dedicado a la preservación, investigación, interpretación y difusión de un patrimonio cultural en el mismo lugar donde se originó o desarrolló su historia. A diferencia de los museos tradicionales, que suelen reunir colecciones y objetos procedentes de distintos lugares, un Museo de Sitio tiene como principal valor el vínculo entre el patrimonio y su entorno original. El edificio, el paisaje, los espacios, los objetos y las huellas del tiempo forman parte de una experiencia que permite comprender la historia desde el lugar donde ocurrió.",
+              "Esta concepción del museo propone una relación directa entre el visitante y el patrimonio. No se trata solamente de observar una construcción o conocer acontecimientos históricos, sino de interpretar las relaciones que existen entre la arquitectura, las personas, la naturaleza y las transformaciones culturales de una sociedad. Cada elemento del conjunto contribuye a construir un relato que permite comprender su significado y reconocer los valores que justifican su conservación.",
             ],
             en: [
               "A site museum is a space devoted to the preservation, research, interpretation and promotion of cultural heritage in the very place where its history began or unfolded. Unlike traditional museums, which usually bring together collections and objects from different places, a site museum's main value lies in the bond between the heritage and its original setting. The building, the landscape, the spaces, the objects and the marks of time are all part of an experience that lets visitors understand history from the place where it happened.",
+              "This idea of the museum proposes a direct relationship between visitors and heritage. It is not only about looking at a building or learning about historical events, but about interpreting the relationships between architecture, people, nature and the cultural transformations of a society. Each element of the ensemble helps build a narrative that reveals its meaning and the values that justify its conservation.",
             ],
           },
           imagen: foto("Galería vidriada del interior de la Casa", "Glazed gallery inside the House", "museo-galeria.jpg"),
@@ -251,11 +253,9 @@ const museoSitio = {
         {
           texto: {
             es: [
-              "Esta concepción del museo propone una relación directa entre el visitante y el patrimonio. No se trata solamente de observar una construcción o conocer acontecimientos históricos, sino de interpretar las relaciones que existen entre la arquitectura, las personas, la naturaleza y las transformaciones culturales de una sociedad. Cada elemento del conjunto contribuye a construir un relato que permite comprender su significado y reconocer los valores que justifican su conservación.",
               "Los Museos de Sitio cumplen, además, una función fundamental en la transmisión de la memoria colectiva. A través de la investigación, la documentación, las actividades educativas y las experiencias de interpretación, permiten que el conocimiento especializado se transforme en una experiencia accesible para toda la comunidad. Su misión no consiste únicamente en conservar aquello que ha llegado hasta el presente, sino también en generar conciencia sobre la importancia de protegerlo para las generaciones futuras.",
             ],
             en: [
-              "This idea of the museum proposes a direct relationship between visitors and heritage. It is not only about looking at a building or learning about historical events, but about interpreting the relationships between architecture, people, nature and the cultural transformations of a society. Each element of the ensemble helps build a narrative that reveals its meaning and the values that justify its conservation.",
               "Site museums also play a key role in passing on collective memory. Through research, documentation, educational activities and interpretive experiences, they turn specialized knowledge into an experience accessible to the whole community. Their mission is not only to conserve what has survived to the present, but also to raise awareness of the importance of protecting it for future generations.",
             ],
           },

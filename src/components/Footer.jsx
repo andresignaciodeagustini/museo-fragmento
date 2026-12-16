@@ -93,7 +93,7 @@ export default function Footer() {
   const f = t.footer;
 
   return (
-    <footer className="footer">
+    <footer className="footer" id="contacto">
       <div className="footer__wrap">
         {/* ---------- Fila superior ---------- */}
         <div className="footer__top">
@@ -212,13 +212,10 @@ export default function Footer() {
           <div className="footer__dev">
             <span>{f.desarrollado}</span>
             <img src={DEV_LOGO} alt="" />
-            <div className="footer__brand" aria-label="BSN Producciones">
-              <span className="footer__brand-b" aria-hidden="true">B</span>
-              <span className="footer__brand-text" aria-hidden="true">
-                <strong>SN</strong>
-                <small>Producciones</small>
-              </span>
-            </div>
+            {/* Nombre con la misma tipografía del resto del pie */}
+            <span className="footer__brand">
+              <strong>BSN</strong> Producciones
+            </span>
           </div>
         </div>
       </div>

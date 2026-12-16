@@ -6,7 +6,10 @@
 }
 
 .wrap {
-  margin: 0 5vw;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 5vw;
+  box-sizing: content-box;
 }
 
 /* ---------- Breadcrumb ---------- */
@@ -39,14 +42,8 @@
   letter-spacing: -0.02em;
 }
 
-/* ---------- Secciones: texto a la izquierda, imágenes a la derecha ---------- */
+/* ---------- Secciones: título, fila de fotos y texto debajo ---------- */
 .seccion {
-  display: grid;
-  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
-  /* Centrado vertical: texto e imágenes quedan parejos y no se forman
-     grandes espacios en blanco debajo de la columna más corta */
-  align-items: center;
-  gap: clamp(24px, 4vw, 56px);
   padding: 36px 0;
   border-bottom: 1px solid #d9d9d9;
 }
@@ -54,12 +51,16 @@
   padding-top: 8px;
 }
 
-.texto h2 {
-  margin: 0 0 18px;
+.h2 {
+  margin: 0 0 20px;
   font-size: clamp(1.6rem, 3vw, 2.2rem);
   font-weight: 700;
   line-height: 1.15;
   letter-spacing: -0.01em;
+}
+
+.texto {
+  margin-top: 24px;
 }
 .texto p {
   margin: 0 0 1.1em;
@@ -70,24 +71,23 @@
   margin-bottom: 0;
 }
 
-/* ---------- Imágenes ---------- */
-/* Grilla de 2 columnas: .mitad ocupa una, el resto ocupa las dos */
+/* ---------- Imágenes en fila ---------- */
 .imagenes {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 18px 12px;
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  max-width: 100%;
+  margin: 0 auto; /* fila centrada */
 }
 .figura {
-  grid-column: span 2;
   margin: 0;
-}
-.mitad {
-  grid-column: span 1;
+  min-width: 0;
 }
 .figura img {
   display: block;
   width: 100%;
   height: auto;
+  object-fit: cover;
 }
 .pie {
   margin-top: 8px;
@@ -114,21 +114,15 @@
   line-height: 1.55;
 }
 
-/* Estilo "tabloide": una sección con fotos a la derecha, la siguiente a la izquierda */
-.seccion:nth-child(even) {
-  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
-}
-.seccion:nth-child(even) .imagenes {
-  order: -1;
-}
-
 /* ---------- Mobile ---------- */
 @media (max-width: 760px) {
-  .seccion,
-  .seccion:nth-child(even) {
-    grid-template-columns: 1fr;
+  .imagenes {
+    flex-wrap: wrap;
   }
-  .seccion:nth-child(even) .imagenes {
-    order: 0;
+  .figura {
+    flex: 1 1 100% !important;
+  }
+  .imagenes {
+    width: 100% !important;
   }
 }

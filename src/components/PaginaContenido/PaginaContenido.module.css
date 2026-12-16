@@ -138,14 +138,16 @@
 
 /* ---------- Bloques texto + imagen ---------- */
 /* Texto un poco más ancho que la foto, como en la referencia */
+/* Armado tipo tabloide: el texto ocupa un poco más que la foto y ambos se
+   centran en vertical, así no quedan huecos debajo de la columna más corta */
 .bloque {
   display: grid;
-  grid-template-columns: 1.1fr 1fr;
-  align-items: start;
+  grid-template-columns: 1.35fr 1fr;
+  align-items: center;
   gap: clamp(20px, 3vw, 40px);
 }
 .imagenIzquierda {
-  grid-template-columns: 1fr 1.1fr;
+  grid-template-columns: 1fr 1.35fr;
 }
 .bloque + .bloque {
   margin-top: 28px;
@@ -187,6 +189,11 @@
   height: auto;
   max-height: 440px;
   object-fit: contain;
+}
+/* Foto chica y centrada en su columna (fotos de baja resolución) */
+.chica {
+  justify-self: center;
+  width: 72%;
 }
 .pendiente {
   display: flex;

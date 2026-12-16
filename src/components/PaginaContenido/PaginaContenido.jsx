@@ -13,6 +13,7 @@ const PENDIENTE = { es: "Foto pendiente", en: "Photo pending" };
 const INICIO = { es: "Inicio", en: "Home" };
 
 // img.entera = true: la foto se ve completa, sin recorte (retratos).
+// img.chica = true: la foto se muestra más chica y centrada en su columna.
 // Se pega al borde exterior según el lado del bloque.
 function Imagen({ img, lang, className, lado }) {
   if (img?.src) {
@@ -20,7 +21,7 @@ function Imagen({ img, lang, className, lado }) {
       img.posicion ?? (img.entera ? (lado === "izquierda" ? "left top" : "right top") : undefined);
     return (
       <figure
-        className={`${styles.imagen} ${img.entera ? styles.entera : ""} ${className ?? ""}`}
+        className={`${styles.imagen} ${img.entera ? styles.entera : ""} ${img.chica ? styles.chica : ""} ${className ?? ""}`}
       >
         <img
           src={img.src}

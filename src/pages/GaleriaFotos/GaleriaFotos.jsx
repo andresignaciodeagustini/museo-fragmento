@@ -12,6 +12,7 @@ const LABELS = {
     siguiente: "Foto siguiente",
     pausar: "Pausar presentación",
     reproducir: "Reproducir presentación",
+    cerrar: "Cerrar",
   },
   en: {
     inicio: "Home",
@@ -20,6 +21,7 @@ const LABELS = {
     siguiente: "Next photo",
     pausar: "Pause slideshow",
     reproducir: "Play slideshow",
+    cerrar: "Close",
   },
 };
 
@@ -47,7 +49,11 @@ export default function GaleriaFotos() {
   const { lang } = useLanguage();
   const labels = LABELS[lang] ?? LABELS.es;
   const { titulo, subtitulo, fotos, grupos } = galeriaFotos;
-  const total = fotos.length;
+  // El carrusel grande solo muestra las fotos que no tienen carrusel: false
+  const carrusel = fotos.filter((f) => f.carrusel !== false);
+  const total = carrusel.length;
+  // Foto abierta en grande (para las que no están en el carrusel)
+  const [ampliada, setAmpliada] = useState(null);
 
   const [index, setIndex] = useState(0);
   // Si la persona prefiere menos movimiento, la presentación arranca pausada
@@ -65,12 +71,27 @@ export default function GaleriaFotos() {
   const anterior = () => setIndex((i) => (i - 1 + total) % total);
   const siguiente = () => setIndex((i) => (i + 1) % total);
 
-  function elegir(i) {
+  // Al tocar una miniatura: si la foto está en el carrusel, se muestra arriba;
+  // si no, se abre ampliada sobre la página.
+  function elegir(foto) {
+    const i = carrusel.indexOf(foto);
+    if (i === -1) {
+      setAmpliada(foto);
+      return;
+    }
     setIndex(i);
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
-  const actual = fotos[index];
+  // Cerrar la foto ampliada con Escape
+  useEffect(() => {
+    if (!ampliada) return;
+    const onKey = (e) => e.key === "Escape" && setAmpliada(null);
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [ampliada]);
+
+  const actual = carrusel[index];
 
   return (
     <article className={styles.page}>
@@ -149,21 +170,19 @@ export default function GaleriaFotos() {
 
         {/* ---------- Grillas de miniaturas, una por grupo ---------- */}
         {grupos.map((g) => {
-          const delGrupo = fotos
-            .map((f, i) => ({ f, i }))
-            .filter(({ f }) => f.grupo === g.id);
+          const delGrupo = fotos.filter((f) => f.grupo === g.id);
           if (delGrupo.length === 0) return null;
           return (
             <section key={g.id} className={styles.grupo}>
               <h2 className={styles.grupoTitulo}>{g.titulo[lang]}</h2>
               <ul className={styles.grid}>
-                {delGrupo.map(({ f, i }) => (
+                {delGrupo.map((f) => (
                   <li key={f.src}>
                     <button
                       type="button"
-                      className={`${styles.thumb} ${g.vertical ? styles.thumbVertical : ""} ${f.ajuste === "contain" ? styles.thumbEntera : ""} ${i === index ? styles.thumbActive : ""}`}
-                      onClick={() => elegir(i)}
-                      aria-current={i === index}
+                      className={`${styles.thumb} ${f.ajuste === "contain" ? styles.thumbEntera : ""} ${f === actual ? styles.thumbActive : ""}`}
+                      onClick={() => elegir(f)}
+                      aria-current={f === actual}
                     >
                       <img
                         src={f.src}
@@ -182,6 +201,30 @@ export default function GaleriaFotos() {
           );
         })}
       </div>
+
+      {/* ---------- Foto ampliada (fotos fuera del carrusel) ---------- */}
+      {ampliada && (
+        <div
+          className={styles.ampliada}
+          role="dialog"
+          aria-modal="true"
+          aria-label={ampliada.titulo[lang]}
+          onClick={() => setAmpliada(null)}
+        >
+          <button
+            type="button"
+            className={styles.cerrar}
+            onClick={() => setAmpliada(null)}
+            aria-label={labels.cerrar}
+          >
+            ×
+          </button>
+          <figure onClick={(e) => e.stopPropagation()}>
+            <img src={ampliada.src} alt={ampliada.titulo[lang]} />
+            <figcaption>{ampliada.titulo[lang]}</figcaption>
+          </figure>
+        </div>
+      )}
     </article>
   );
 }

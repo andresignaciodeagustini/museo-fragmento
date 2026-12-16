@@ -86,18 +86,19 @@ export default function Navbar() {
     },
     { to: "/asociacion", label: t.nav.asociacion, children: [] },
     { to: "/inmersiva/audioguias", label: t.nav.audioguias, children: [] },
-    {
-      to: "/contacto/escribinos",
-      label: t.nav.contacto,
-      children: [
-        { to: "/contacto/escribinos", label: t.nav.escribinos },
-        { to: "/contacto/experiencia", label: t.nav.experiencia },
-        { to: "/contacto/redes", label: t.nav.redes },
-      ],
-    },
+    // Contacto no es una sección aparte: baja hasta el pie de la página,
+    // donde están el mail, el teléfono, la dirección y las redes.
+    { to: { hash: "#contacto" }, label: t.nav.contacto, children: [], alPie: true },
   ];
 
   const close = () => setOpen(false);
+
+  // Baja suave hasta el pie (#contacto), aunque ya se haya hecho clic antes
+  const irAlPie = () => {
+    requestAnimationFrame(() =>
+      document.getElementById("contacto")?.scrollIntoView({ behavior: "smooth" })
+    );
+  };
 
   // Al hacer clic en un ítem del panel se le saca el foco para que el
   // panel se cierre (si no, :focus-within lo mantendría abierto).
@@ -138,7 +139,10 @@ export default function Navbar() {
               <Link
                 to={link.to}
                 className="navbar__link"
-                onClick={blurOnClick}
+                onClick={(e) => {
+                  blurOnClick(e);
+                  if (link.alPie) irAlPie();
+                }}
               >
                 {link.label}
                 {link.children.length > 0 && <Chevron />}
@@ -181,7 +185,13 @@ export default function Navbar() {
         <nav className="navbar__links navbar__links--mobile">
           {mainLinks.map((link) => (
             <div key={link.label} className="navbar__mobile-group">
-              <Link to={link.to} onClick={close}>
+              <Link
+                to={link.to}
+                onClick={() => {
+                  close();
+                  if (link.alPie) irAlPie();
+                }}
+              >
                 {link.label}
               </Link>
               {link.children.map((child) => (
