@@ -1,0 +1,73 @@
+/* Página "Visita virtual". La base (cabecera, títulos, texto) viene de
+   PaginaContenido.module.css; acá solo lo propio de esta página. */
+
+.botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+.boton {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  background: #000;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid #000;
+}
+.boton:hover {
+  background: #2b2b2b;
+}
+.botonSecundario {
+  background: #fff;
+  color: #000;
+}
+.botonSecundario:hover {
+  background: #f0f0f0;
+}
+
+/* Pasos numerados */
+.pasos {
+  margin: 0;
+  padding-left: 1.4em;
+}
+.pasos li {
+  margin-bottom: 28px;
+  padding-left: 6px;
+  font-size: clamp(1rem, 1.3vw, 1.1rem);
+  line-height: 1.6;
+}
+.pasos li::marker {
+  font-weight: 700;
+}
+.pasos p {
+  margin: 0;
+}
+.pasos a {
+  color: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+}
+.imagen {
+  display: block;
+  width: 100%;
+  max-width: 900px;
+  height: auto;
+  margin-top: 16px;
+  border: 1px solid #e2e2e2;
+}
+
+.sugerencia {
+  margin: 8px 0 0;
+  padding: 16px 20px;
+  background: #f3f1ec;
+  font-size: clamp(1rem, 1.3vw, 1.1rem);
+  line-height: 1.6;
+}
+
+.cierre {
+  font-weight: 700;
+}

@@ -13,7 +13,7 @@ const ARCHIVO_URL = "https://monoambiente.com.ar/amanciowilliams/";
 const MUNICIPALIDAD_URL = "https://www.mardelplata.gob.ar";
 // Página oficial donde se publican los horarios y reservas (cambian seguido)
 const HORARIOS_URL = "https://www.turismomardelplata.gob.ar";
-const DONAR_PATH = "/entradas"; // TODO: página real de donaciones
+const DONAR_PATH = "/donar";
 const DEV_LOGO = "/assets/logo-empresa.png";
 
 const svgBase = {

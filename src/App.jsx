@@ -1,6 +1,7 @@
 import { Routes, Route, Navigate } from "react-router-dom";
 import Navbar from "./components/Navbar.jsx";
 import Footer from "./components/Footer.jsx";
+import VisitaVirtual from "./pages/VisitaVirtual.jsx";
 import ScrollToTop from "./components/ScrollToTop.jsx";
 import PaginaProvisoria from "./components/PaginaProvisoria.jsx";
 import Home from "./pages/Home.jsx";
@@ -37,10 +38,12 @@ export default function App() {
 
           {/* Audioguías: nueva ruta. /galeria redirige para que el QR impreso siga andando. */}
           <Route path="/inmersiva/audioguias" element={<Galeria />} />
+          <Route path="/visita-virtual" element={<VisitaVirtual />} />
           <Route path="/galeria" element={<Navigate to="/inmersiva/audioguias" replace />} />
 
           <Route path="/visita" element={<Visita />} />
           <Route path="/entradas" element={<Entradas />} />
+          <Route path="/donar" element={<PaginaContenido pagina={paginas.donar} />} />
           {/* La Asociación: una sola página con Quiénes somos, Comisión Directiva y Socios */}
           <Route path="/asociacion" element={<PaginaContenido pagina={paginas.asociacion} />} />
           <Route path="/quienes-somos" element={<Navigate to="/asociacion" replace />} />

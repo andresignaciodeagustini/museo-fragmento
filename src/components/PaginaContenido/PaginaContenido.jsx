@@ -15,6 +15,8 @@ const INICIO = { es: "Inicio", en: "Home" };
 // img.entera = true: la foto se ve completa, sin recorte (retratos).
 // img.chica = true: la foto se muestra más chica y centrada en su columna.
 // img.proporcion = ancho/alto de la foto: llena la columna sin recortarse.
+// img.ancha = true (en un bloque sin texto): la foto ocupa todo el ancho, completa.
+// pagina.hero.pie = epígrafe debajo de la imagen principal.
 // Se pega al borde exterior según el lado del bloque.
 function Imagen({ img, lang, className, lado }) {
   if (img?.src) {
@@ -59,7 +61,7 @@ function Listas({ listas, lang }) {
             {lista.items.map((item, j) => (
               <li key={j}>
                 {item.rol && <strong>{item.rol[lang]}: </strong>}
-                {item.nombre}
+                {typeof item.nombre === "string" ? item.nombre : item.nombre[lang]}
               </li>
             ))}
           </ul>
@@ -71,6 +73,14 @@ function Listas({ listas, lang }) {
 
 function Bloque({ bloque, lang }) {
   const tieneImagen = Boolean(bloque.imagen);
+  // Bloque de una sola foto a todo el ancho, sin texto (por ejemplo, fotos de Grete Stern)
+  if (bloque.imagen?.ancha && !bloque.texto) {
+    return (
+      <div className={styles.fotoAncha}>
+        <Imagen img={bloque.imagen} lang={lang} />
+      </div>
+    );
+  }
   const clases = [
     styles.bloque,
     tieneImagen ? "" : styles.soloTexto,
@@ -124,6 +134,9 @@ export default function PaginaContenido({ pagina }) {
       )}
 
       <div className={styles.wrap}>
+        {/* Epígrafe de la imagen principal */}
+        {pagina.hero?.pie && <p className={styles.heroPie}>{pagina.hero.pie[lang]}</p>}
+
         <nav className={styles.breadcrumb} aria-label="Breadcrumb">
           <Link to="/">{INICIO[lang]}</Link>
           {pagina.migas?.map((m) => (

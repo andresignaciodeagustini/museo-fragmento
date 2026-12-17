@@ -36,7 +36,8 @@
     "escribinos": "Escribinos",
     "experiencia": "Compartí tu Experiencia",
     "redes": "Redes Sociales",
-    "audioguias": "Audioguías"
+    "audioguias": "Audioguías",
+    "visitaVirtual": "Visita virtual"
   },
   "hero": {
     "titulo": "Audio Guía",
@@ -53,7 +54,8 @@
   "info": {
     "titulo": "Descubrí el Museo\nCasa sobre el Arroyo",
     "instagram": "Instagram AACASA",
-    "sumate": "Sumate a la AACASA"
+    "sumate": "Sumate a la AACASA",
+    "auriculares": "Traé tus auriculares para realizar la audioguía."
   },
   "audioguias": {
     "titulo": "Audioguías",

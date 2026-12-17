@@ -517,6 +517,15 @@ img { max-width: 100%; display: block; }
   font-weight: 400;
   white-space: pre-line;
 }
+.home-info__sub {
+  display: inline-block;
+  margin-top: 10px;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+.home-info__sub:hover { text-decoration: underline; }
 .home-info__actions {
   display: flex;
   align-items: stretch;

@@ -70,7 +70,7 @@ export default function Navbar() {
   };
   useEffect(() => () => clearTimeout(timerCierre.current), []);
 
-  // Orden del menú: La Casa, La Asociación, Audioguías y Contacto.
+  // Orden del menú: La Casa, La Asociación, Audioguías, Visita virtual y Contacto.
   // "La Asociación" y "Audioguías" son accesos directos, sin desplegable.
   const mainLinks = [
     {
@@ -86,6 +86,7 @@ export default function Navbar() {
     },
     { to: "/asociacion", label: t.nav.asociacion, children: [] },
     { to: "/inmersiva/audioguias", label: t.nav.audioguias, children: [] },
+    { to: "/visita-virtual", label: t.nav.visitaVirtual, children: [] },
     // Contacto no es una sección aparte: baja hasta el pie de la página,
     // donde están el mail, el teléfono, la dirección y las redes.
     { to: { hash: "#contacto" }, label: t.nav.contacto, children: [], alPie: true },

@@ -249,3 +249,23 @@
 .seccion[id] {
   scroll-margin-top: 24px;
 }
+
+/* Epígrafe de la imagen principal */
+.heroPie {
+  margin: 10px 0 0;
+  font-size: 0.85rem;
+  line-height: 1.35;
+  color: #5a5b5e;
+}
+
+/* Foto sola a todo el ancho (sin texto), completa y sin recorte */
+.fotoAncha {
+  margin-top: 28px;
+}
+.fotoAncha .imagen img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  max-height: none;
+  object-fit: contain;
+}

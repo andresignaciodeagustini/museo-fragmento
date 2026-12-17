@@ -353,6 +353,23 @@ const investigador = (nombre, lado, es, en, extra) => ({
   ],
 });
 
+// Una sección por foto de Grete Stern: la foto ocupa todo el ancho, sin texto.
+const galeriaGreteStern = (archivos) =>
+  archivos.map((archivo, i) => ({
+    bloques: [
+      {
+        imagen: {
+          ...foto(
+            `Fotografía de Grete Stern de la Casa sobre el Arroyo (${i + 1})`,
+            `Photograph of the House over the Stream by Grete Stern (${i + 1})`,
+            archivo
+          ),
+          ancha: true,
+        },
+      },
+    ],
+  }));
+
 const investigaciones = {
   hero: {
     ...foto(
@@ -360,19 +377,25 @@ const investigaciones = {
       "Site plan of the House with geometric tracings",
       "investigaciones-banner.jpg" // versión apaisada del plano, ocupa todo el ancho
     ),
+    pie: {
+      es: "Estudio geométrico del emplazamiento del conjunto Casa sobre el Arroyo. Herman Clinckspoor.",
+      en: "Geometric study of the siting of the House over the Stream ensemble. Herman Clinckspoor.",
+    },
   },
   migas: [LA_CASA],
-  titulo: { es: "Investigaciones e intervenciones", en: "Research and interventions" },
+  titulo: { es: "Algunas investigaciones e intervenciones", en: "Some research and interventions" },
   secciones: [
     {
       bloques: [
         {
           texto: {
             es: [
-        "La Casa sobre el Arroyo ha sido objeto de numerosos estudios sobre su arquitectura, su singular estructura de hormigón armado, su relación con el paisaje, su historia y los desafíos de su conservación. La documentación de archivo, la investigación académica y el trabajo de distintos especialistas ayudan a conocer mejor este conjunto patrimonial y a compartir su valor con las nuevas generaciones."
+        "La Casa sobre el Arroyo ha sido objeto de numerosos estudios e intervenciones vinculados con su arquitectura, su singular estructura de hormigón armado, su relación con el paisaje, su historia y los desafíos de su conservación. A lo largo del tiempo, numerosas personas, investigadores e instituciones han contribuido, desde distintos ámbitos y perspectivas, al conocimiento, la recuperación y la puesta en valor de este conjunto patrimonial.",
+        "En esta sección presentamos algunas de esas investigaciones e intervenciones, junto con las personas que consideramos destacadas por sus aportes. Se trata de un recorrido necesariamente abierto, que no pretende abarcar la totalidad de quienes han formado parte de esta historia, sino reconocer algunas contribuciones significativas y mantener vivo el espacio para incorporar nuevas miradas, trabajos y protagonistas que continúen enriqueciendo el conocimiento sobre la Casa."
       ],
             en: [
-        "The House over the Stream has been the subject of numerous studies on its architecture, its unique reinforced concrete structure, its relationship with the landscape, its history and the challenges of its conservation. Archival documentation, academic research and the work of different specialists help us better understand this heritage ensemble and share its value with new generations."
+        "The House over the Stream has been the subject of many studies and interventions related to its architecture, its unique reinforced concrete structure, its relationship with the landscape, its history and the challenges of its conservation. Over time, many people, researchers and institutions have contributed, from different fields and perspectives, to the knowledge, recovery and enhancement of this heritage ensemble.",
+        "In this section we present some of that research and those interventions, together with the people we consider outstanding for their contributions. It is a necessarily open account: it does not aim to cover everyone who has been part of this story, but to recognize some significant contributions and keep room to add new perspectives, works and people who continue to enrich our knowledge of the House."
       ],
           },
         },
@@ -416,37 +439,20 @@ const investigaciones = {
       ] }
     ),
     investigador(
-      "Magalí Marazzo",
+      "Roberto Fernández",
       "derecha",
       [
-        "La recuperación integral de la Casa sobre el Arroyo tuvo también una etapa de gestión institucional y coordinación del proceso de restauración. En ella participó Magalí Marazzo, como directora del Museo Casa sobre el Arroyo y responsable de su gestión en la Secretaría de Obras y Planeamiento Urbano de la Municipalidad de General Pueyrredon.",
-        "Su tarea estuvo vinculada al seguimiento de la recuperación, a la articulación con los organismos públicos involucrados para el restauro y a la etapa final de las obras. En ese período se amplió el alcance de los trabajos previstos inicialmente, sumando intervenciones de seguridad perimetral, iluminación y recuperación del entorno, incluyendo el cauce del arroyo y el parque. Así, la intervención abarcó no sólo el edificio principal sino también su entorno inmediato."
+        "Arquitecto, doctor en arquitectura, docente, investigador y crítico argentino con una destacada trayectoria académica e institucional en la ciudad de Mar del Plata. Investigador especializado en la obra de Amancio Williams. Sus libros, entre ellos Amancio Williams. Idea dibujada y Dibujar también es pensar: los proyectos de Amancio Williams, leídos a través de sus dibujos, reconstruyen el proceso creativo del arquitecto a partir de sus dibujos y proyectos.",
+        "Esa lectura permite entender la Casa sobre el Arroyo no solo como obra terminada, sino como parte de un pensamiento proyectual más amplio. Fernández también es citado en trabajos académicos sobre Williams para situar su obra en la Buenos Aires cosmopolita de las vanguardias migrantes. Su aporte principal fue poner en valor ese pensamiento detrás de la casa-puente, lo que ayudó a reconocerla como una de las obras más importantes de la arquitectura moderna argentina."
       ],
       [
-        "The comprehensive recovery of the House over the Stream also had a stage of institutional management and coordination of the restoration process. Magalí Marazzo took part in it as director of the House over the Stream Museum and head of its management at the Department of Public Works and Urban Planning of the Municipality of General Pueyrredon.",
-        "Her work involved following up on the recovery, coordinating with the public bodies involved in the restoration and overseeing the final stage of the works. During that period the scope of the originally planned works was expanded to include perimeter security, lighting and the recovery of the surroundings, including the streambed and the park. The intervention thus covered not only the main building but also its immediate surroundings."
-      ],
-      { es: [
-        "Esta etapa culminó con la restauración de la vivienda y del pabellón de servicio y con la reapertura del Museo el 20 de abril de 2023, con presencia de autoridades nacionales, provinciales y municipales.",
-        "La restauración fue posible gracias a distintas etapas, responsabilidades y aportes: el conocimiento acumulado durante décadas y la capacidad de gestión para llevar adelante las obras necesarias."
-      ], en: [
-        "This stage culminated in the restoration of the house and the service pavilion and the reopening of the Museum on April 20, 2023, attended by national, provincial and municipal authorities.",
-        "The restoration was made possible by different stages, responsibilities and contributions: knowledge accumulated over decades and the management capacity to carry out the necessary works."
-      ] }
-    ),
-    investigador(
-      "Marcelo Gardinetti",
-      "izquierda",
-      [
-        "El arquitecto Marcelo Gardinetti publicó en 2026 el ensayo Casa sobre el Arroyo: tectónica del paisaje, experiencia y temporalidad. Su análisis vincula la estructura de hormigón, la experiencia espacial y la transformación del entorno natural. En particular, examina cómo el entubamiento del arroyo Las Chacras modificó la percepción del lugar y convirtió parte de su experiencia original en memoria. Esta lectura contemporánea invita a pensar la Casa como una relación entre técnica, paisaje y tiempo, además de como objeto arquitectónico."
-      ],
-      [
-        "In 2026, architect Marcelo Gardinetti published the essay Casa sobre el Arroyo: tectónica del paisaje, experiencia y temporalidad (House over the Stream: landscape tectonics, experience and temporality). His analysis links the concrete structure, the spatial experience and the transformation of the natural surroundings. In particular, he examines how piping the Las Chacras stream changed the perception of the place and turned part of its original experience into memory. This contemporary reading invites us to think of the House as a relationship between technique, landscape and time, as well as an architectural object."
+        "Argentine architect, Doctor of Architecture, teacher, researcher and critic with an outstanding academic and institutional career in the city of Mar del Plata. He specializes in the work of Amancio Williams. His books, among them Amancio Williams. Idea dibujada and Dibujar también es pensar: los proyectos de Amancio Williams, leídos a través de sus dibujos, reconstruct the architect's creative process through his drawings and projects.",
+        "That reading makes it possible to understand the House over the Stream not only as a finished work, but as part of a broader design thinking. Fernández is also cited in academic studies on Williams to place his work in the cosmopolitan Buenos Aires of the migrant avant-gardes. His main contribution was to highlight the thinking behind the bridge-house, which helped recognize it as one of the most important works of Argentine modern architecture."
       ]
     ),
     investigador(
       "Daniel Merro Johnston",
-      "derecha",
+      "izquierda",
       [
         "El arquitecto Daniel Merro Johnston es autor de La Casa sobre el Arroyo: Amancio Williams en Argentina (2014), una investigación histórica y arquitectónica. A partir de documentos originales, correspondencia y testimonios, reconstruyó el contexto cultural y técnico del proyecto y de su construcción.",
         "Junto con Juan Ignacio Rey Rey, estudió también el comportamiento estructural de la vivienda y los problemas que llevaron a rehacer parte de la bóveda durante la obra. Su trabajo ofrece una mirada documentada sobre el proceso creativo y constructivo de uno de los ejemplos más reconocidos de la arquitectura moderna argentina."
@@ -458,7 +464,7 @@ const investigaciones = {
     ),
     investigador(
       "Pablo Mastropasqua",
-      "izquierda",
+      "derecha",
       [
         "El arquitecto Pablo Mastropasqua abordó la situación patrimonial de la Casa y las perspectivas de su recuperación en el trabajo Casa sobre el Arroyo. Situación y perspectivas de su puesta en valor, que se inscribe en el debate sobre la conservación de la arquitectura moderna y el rol de las instituciones en su protección.",
         "A través de intervenciones públicas y aportes profesionales, planteó la conveniencia de una restauración integral, con criterios técnicos y una mirada a largo plazo para el conjunto."
@@ -469,20 +475,20 @@ const investigaciones = {
       ]
     ),
     investigador(
-      "Mario Boris Pangos",
-      "derecha",
+      "Mario Boris Pangos y María del Luján Puglia",
+      "izquierda",
       [
-        "El arquitecto paisajista Mario Boris Pangos investigó el conjunto desde la perspectiva del paisaje cultural. En Sitio, Casa sobre el Arroyo. Apuntes para la preservación del conjunto, propone considerar el parque, la topografía y la relación histórica entre arquitectura y naturaleza como dimensiones inseparables de su valor patrimonial.",
-        "Su enfoque amplía la mirada más allá del edificio y plantea la necesidad de estudiar, proteger y gestionar el sitio en su totalidad, entendiendo el entorno como parte de la experiencia concebida por Amancio Williams y Delfina Gálvez."
+        "El arquitecto paisajista Mario Boris Pangos investigó el sitio Casa sobre el Arroyo desde la perspectiva del paisaje cultural, conjuntamente con la ing. agr. y paisajista María del Luján Puglia. En su encuadre para la preservación del conjunto, se propone considerar el parque, la topografía y la relación histórica entre arquitectura y naturaleza como dimensiones inseparables de su valor patrimonial.",
+        "Este valioso enfoque amplía la mirada más allá del edificio y plantea la necesidad de estudiar, proteger y gestionar el sitio en su totalidad, entendiendo el entorno como parte de la experiencia concebida por Amancio Williams y Delfina Gálvez."
       ],
       [
-        "Landscape architect Mario Boris Pangos studied the ensemble from the perspective of cultural landscape. In Sitio, Casa sobre el Arroyo. Apuntes para la preservación del conjunto (Site, House over the Stream: notes for the preservation of the ensemble), he proposes treating the park, the topography and the historical relationship between architecture and nature as inseparable dimensions of its heritage value.",
-        "His approach looks beyond the building and calls for studying, protecting and managing the site as a whole, understanding the surroundings as part of the experience conceived by Amancio Williams and Delfina Gálvez."
+        "Landscape architect Mario Boris Pangos studied the House over the Stream site from the perspective of cultural landscape, together with agronomist and landscape designer María del Luján Puglia. Their framework for preserving the ensemble proposes treating the park, the topography and the historical relationship between architecture and nature as inseparable dimensions of its heritage value.",
+        "This valuable approach looks beyond the building and calls for studying, protecting and managing the site as a whole, understanding the surroundings as part of the experience conceived by Amancio Williams and Delfina Gálvez."
       ]
     ),
     investigador(
       "Juan Ignacio Rey Rey",
-      null,
+      "derecha",
       [
         "Juan Ignacio Rey Rey es coautor, junto con Daniel Merro Johnston, de La estructura de la Casa sobre el Arroyo, investigación presentada en 2013. El estudio analiza el diseño resistente de la vivienda y revisa documentación del Archivo Williams para explicar las dificultades técnicas surgidas durante su ejecución, entre ellas las desviaciones geométricas que llevaron a demoler y reconstruir parte de la estructura."
       ],
@@ -490,6 +496,26 @@ const investigaciones = {
         "Juan Ignacio Rey Rey is co-author, with Daniel Merro Johnston, of La estructura de la Casa sobre el Arroyo (The structure of the House over the Stream), a study presented in 2013. It analyzes the structural design of the house and reviews documents from the Williams Archive to explain the technical difficulties that arose during construction, including the geometric deviations that led to part of the structure being demolished and rebuilt."
       ]
     ),
+
+    investigador(
+      "Grete Stern",
+      "izquierda",
+      [
+        "Grete Stern, fotógrafa de origen alemán nacionalizada argentina, registró la Casa sobre el Arroyo en 1947, poco después de su construcción. Sus imágenes fueron publicadas en revistas de arquitectura de la época, como La Arquitectura de Hoy y Nuestra Arquitectura, y pasaron a formar parte del conjunto documental de Amancio Williams. Hoy ese archivo se conserva en el Centro Canadiense de Arquitectura (Montreal) y fue la base de muestras internacionales como \"Modelo para armar\", exhibida en Roma en 2023.",
+        "Su mirada convirtió a la obra en una referencia de la arquitectura moderna: la casa-puente, suspendida sobre el arroyo Las Chacras, quedó fijada en imágenes que la difundieron mucho más allá de Mar del Plata. A continuación, algunas de sus fotografías de La Casa sobre el Arroyo."
+      ],
+      [
+        "Grete Stern, a German-born photographer who became an Argentine citizen, photographed the House over the Stream in 1947, shortly after it was built. Her images were published in architecture magazines of the time, such as La Arquitectura de Hoy and Nuestra Arquitectura, and became part of Amancio Williams's documentary collection. Today that archive is kept at the Canadian Centre for Architecture (Montreal) and was the basis of international exhibitions such as \"Modelo para armar\", shown in Rome in 2023.",
+        "Her eye turned the work into a reference of modern architecture: the bridge-house, suspended over the Las Chacras stream, was captured in images that spread it far beyond Mar del Plata. Below are some of her photographs of the House over the Stream."
+      ]
+    ),
+
+    // Fotos de Grete Stern de la Casa: grandes, del mismo tamaño y sin texto.
+    // Para sumarlas, copiar las imágenes en public/assets/paginas/grete-stern/
+    // y agregar cada una a la lista (en el orden en que vienen numeradas).
+    ...galeriaGreteStern([
+      // "grete-stern/1.jpg",
+    ]),
   ],
 };
 
@@ -537,6 +563,63 @@ const familiaWilliams = {
         "Their involvement helped pass on an architectural and cultural heritage that is once again open to the community and the world."
       ],
           },
+        },
+      ],
+    },
+  ],
+};
+
+/* =====================================================================
+   DONAR
+   Alias y titular: completar ALIAS_DONACION y TITULAR_DONACION cuando
+   la Asociación los envíe.
+   ===================================================================== */
+const ALIAS_DONACION = ""; // TODO: alias de la cuenta
+const TITULAR_DONACION = ""; // TODO: titular de la cuenta
+const PROXIMAMENTE = { es: "Próximamente", en: "Coming soon" };
+
+const donar = {
+  hero: {
+    ...foto("La Casa sobre el Arroyo", "The House over the Stream", "museo-hero-casa.jpg"),
+    posicion: "center 45%",
+  },
+  migas: [],
+  titulo: {
+    es: "Ayudanos a preservar la Casa sobre el Arroyo",
+    en: "Help us preserve the House over the Stream",
+  },
+  secciones: [
+    {
+      bloques: [
+        {
+          texto: {
+            es: [
+              "La preservación de nuestro patrimonio es una tarea colectiva. La recuperación y el cuidado de la Casa sobre el Arroyo son posibles gracias al compromiso de muchas personas que, con su tiempo, su trabajo y sus aportes, contribuyen desinteresadamente a mantener vivo este lugar único.",
+              "Hoy también podés ser parte de esa historia. Tu donación, sin importar su monto, es una ayuda fundamental para acompañar el trabajo de la Asociación Amigos de la Casa sobre el Arroyo y colaborar con la conservación, difusión y puesta en valor de este patrimonio cultural.",
+              "Cada aporte cuenta. Entre todos hacemos posible que la Casa siga viva, abierta y al alcance de las futuras generaciones.",
+            ],
+            en: [
+              "Preserving our heritage is a collective task. The recovery and care of the House over the Stream are possible thanks to the commitment of many people who, with their time, work and contributions, selflessly help keep this unique place alive.",
+              "Today you can also be part of that story. Your donation, whatever the amount, is essential support for the work of the Friends of the House over the Stream Association and helps with the conservation, promotion and enhancement of this cultural heritage.",
+              "Every contribution counts. Together we make it possible for the House to stay alive, open and within reach of future generations.",
+            ],
+          },
+          listas: [
+            {
+              titulo: { es: "Datos para tu donación", en: "Donation details" },
+              items: [
+                {
+                  rol: { es: "Alias", en: "Alias" },
+                  nombre: ALIAS_DONACION || PROXIMAMENTE,
+                },
+                {
+                  rol: { es: "Titular", en: "Account holder" },
+                  nombre: TITULAR_DONACION || PROXIMAMENTE,
+                },
+              ],
+            },
+          ],
+          destacado: { es: "¡Gracias por ser parte!", en: "Thank you for being part of it!" },
         },
       ],
     },
@@ -594,6 +677,7 @@ const asociacion = {
 
 const paginas = {
   asociacion,
+  donar,
   familiaWilliams,
   quienesSomos,
   comisionDirectiva,

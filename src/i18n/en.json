@@ -36,7 +36,8 @@
     "escribinos": "Write to Us",
     "experiencia": "Share Your Experience",
     "redes": "Social Media",
-    "audioguias": "Audio Guides"
+    "audioguias": "Audio Guides",
+    "visitaVirtual": "Virtual tour"
   },
   "hero": {
     "titulo": "Audio Guide",
@@ -53,7 +54,8 @@
   "info": {
     "titulo": "Discover the Museum\nHouse Over the Stream",
     "instagram": "Instagram AACASA",
-    "sumate": "Join AACASA"
+    "sumate": "Join AACASA",
+    "auriculares": "Bring your headphones for the audio guide."
   },
   "audioguias": {
     "titulo": "Audio guides",

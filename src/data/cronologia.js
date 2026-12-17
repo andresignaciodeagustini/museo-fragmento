@@ -153,15 +153,15 @@ export const cronologia = {
 
     {
       titulo: {
-        es: "2005–2023 · Recuperación y reapertura",
-        en: "2005–2023 · Recovery and reopening",
+        es: "2005–2021 · Recuperación patrimonial",
+        en: "2005–2021 · Heritage recovery",
       },
       texto: {
         es: [
-          "A fin de recuperar este importante bien privado de reconocimiento internacional, en 2005 la Municipalidad de General Pueyrredón asumió tareas de tutela, seguridad y saneamiento. El proceso público avanzó en los años siguientes y, en diciembre de 2012, el municipio adquirió la fracción que contenía la vivienda-estudio y el pabellón de servicio, equivalente al 60 % de las dos hectáreas del conjunto. En 2013 creó el Museo Casa sobre el Arroyo. Durante 2013 y 2014 se incentivaron gestiones destinadas a incorporar el sector restante, aún no incluido. A partir de allí se sucedieron tareas de documentación, conservación y puesta en valor, hasta la restauración integral financiada por el Estado nacional, iniciada en 2021 y culminada con la reapertura pública de la Casa en abril de 2023.",
+          "A fin de recuperar este importante bien privado de reconocimiento internacional, en 2005 la Municipalidad de General Pueyrredón asumió tareas de tutela, seguridad y saneamiento. El proceso público avanzó en los años siguientes y, en diciembre de 2012, el municipio adquirió la fracción que contenía la vivienda-estudio y el pabellón de servicio, equivalente al 60 % de las dos hectáreas del conjunto. En 2013 creó el Museo Casa sobre el Arroyo. Durante 2013 y 2014 se incentivaron gestiones destinadas a incorporar el sector restante, aún no incluido. A partir de allí se sucedieron tareas de documentación, conservación y puesta en valor, hasta la restauración integral financiada por el Estado nacional.",
         ],
         en: [
-          "In order to recover this important private property of international renown, in 2005 the Municipality of General Pueyrredón took on tasks of guardianship, security and cleanup. The public process advanced in the following years and, in December 2012, the municipality acquired the portion containing the house-studio and the service pavilion, equivalent to 60% of the two hectares of the site. In 2013 it created the House Over the Stream Museum. During 2013 and 2014, efforts were stepped up to incorporate the remaining sector, which was not yet included. From then on came documentation, conservation and enhancement work, up to the full restoration funded by the national government, begun in 2021 and completed with the public reopening of the House in April 2023.",
+          "In order to recover this important private property of international renown, in 2005 the Municipality of General Pueyrredón took on tasks of guardianship, security and cleanup. The public process advanced in the following years and, in December 2012, the municipality acquired the portion containing the house-studio and the service pavilion, equivalent to 60% of the two hectares of the site. In 2013 it created the House Over the Stream Museum. During 2013 and 2014, efforts were stepped up to incorporate the remaining sector, which was not yet included. From then on came documentation, conservation and enhancement work, up to the full restoration funded by the national government.",
         ],
       },
       imagenes: [
@@ -181,29 +181,36 @@ export const cronologia = {
     },
 
     {
-      titulo: { es: "La familia Williams", en: "The Williams family" },
+      titulo: {
+        es: "2021–2023 · Gestión y concreción de la restauración",
+        en: "2021–2023 · Managing and completing the restoration",
+      },
       texto: {
         es: [
-          "La Casa sobre el Arroyo no sólo es una obra de Amancio Williams y Delfina Gálvez Bunge: también es parte de la historia de su familia. Sus ocho hijos, Verónica (1942), Florencia (1944), Inés (1945), Cristóbal (1948), Gloria (1949), Teresa (1950), Pablo (1952) y Claudio (1954), mantuvieron durante décadas un vínculo estrecho con la Casa y con la memoria de sus padres.",
-          "A lo largo del tiempo acompañaron y respaldaron las distintas iniciativas de defensa, conservación y recuperación del conjunto. Su compromiso ayudó a que la historia de la Casa se mantuviera presente y a que su valor siguiera siendo reconocido, aun en los momentos en que su futuro era incierto."
+          "Durante la etapa final del proceso, Magalí Marazzo, directora del Museo Casa sobre el Arroyo, tuvo a su cargo la gestión institucional y la articulación de los recursos necesarios para llevar adelante las obras de restauración. Esta instancia permitió concretar las intervenciones proyectadas, sustentadas en las investigaciones históricas y técnicas desarrolladas previamente por Herman Clinckspoor, Graciela Di Iorio, y el apoyo del Archivo Williams, cuyo trabajo constituyó una base fundamental para la recuperación del conjunto. El proceso culminó con la reapertura del Museo el 20 de abril de 2023.",
         ],
         en: [
-          "The House over the Stream is not only a work by Amancio Williams and Delfina Gálvez Bunge: it is also part of their family's history. Their eight children, Verónica (1942), Florencia (1944), Inés (1945), Cristóbal (1948), Gloria (1949), Teresa (1950), Pablo (1952) and Claudio (1954), kept a close bond with the House and with their parents' memory for decades.",
-          "Over time they supported and backed the different initiatives to defend, conserve and recover the ensemble. Their commitment helped keep the history of the House alive and its value recognized, even at times when its future was uncertain."
+          "During the final stage of the process, Magalí Marazzo, director of the House over the Stream Museum, was in charge of institutional management and of bringing together the resources needed to carry out the restoration works. This stage made it possible to complete the planned interventions, based on the historical and technical research previously carried out by Herman Clinckspoor and Graciela Di Iorio, and on the support of the Williams Archive, whose work was a fundamental basis for the recovery of the ensemble. The process culminated with the reopening of the Museum on April 20, 2023.",
         ],
       },
       imagenes: [
         {
-          src: "/assets/Cronologia/familia-1.jpg",
-          proporcion: 1.0,
-          alt: { es: "Amancio Williams, Delfina Gálvez Bunge y sus hijos", en: "Amancio Williams, Delfina G\u00e1lvez Bunge and their children" },
-          pie: { es: "Amancio Williams, Delfina Gálvez Bunge y sus hijos.", en: "Amancio Williams, Delfina G\u00e1lvez Bunge and their children." },
+          src: "/assets/Galeria/nuevas/obras-de-restauracion-de-facahadas.jpg",
+          proporcion: 0.8,
+          alt: {
+            es: "Andamios durante la restauración de las fachadas",
+            en: "Scaffolding during the restoration of the façades",
+          },
+          pie: { es: "Obras de restauración de fachadas.", en: "Restoration work on the façades." },
         },
         {
-          src: "/assets/Cronologia/familia-2.jpg",
-          proporcion: 1.0,
-          alt: { es: "Amancio y su madre, Irma Paats", en: "Amancio and his mother, Irma Paats" },
-          pie: { es: "Amancio y su madre, Irma Paats.", en: "Amancio and his mother, Irma Paats." },
+          src: "/assets/Galeria/nuevas/proceso-de-restauracion.jpg",
+          proporcion: 0.8,
+          alt: {
+            es: "Interior de la Casa durante el proceso de restauración",
+            en: "Interior of the House during the restoration process",
+          },
+          pie: { es: "Proceso de restauración.", en: "Restoration process." },
         },
       ],
     },

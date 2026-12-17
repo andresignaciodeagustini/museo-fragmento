@@ -5,8 +5,8 @@ import personas from "../data/personas.js";
 
 // "Sumate a la AACASA" lleva al apartado Socios de la página La Asociación.
 const SUMATE_PATH = "/asociacion#socios";
-// TODO: página real de donaciones (mismo destino que el botón Donar del pie)
-const DONAR_PATH = "/entradas";
+// Página de donaciones (mismo destino que el botón Donar del pie)
+const DONAR_PATH = "/donar";
 
 // Orden en que aparecen las personalidades dentro de "La Casa"
 const ORDEN = ["alberto", "amancio", "delfina"];
@@ -204,7 +204,13 @@ export default function Home() {
 
       {/* ---------- Franja de información ---------- */}
       <section className="home-wrap home-info">
-        <h2 className="home-info__title">{t.info.titulo}</h2>
+        <div>
+          <h2 className="home-info__title">{t.info.titulo}</h2>
+          {/* Aviso para la visita: traer auriculares para la audioguía */}
+          <Link to="/inmersiva/audioguias" className="home-info__sub">
+            {t.info.auriculares}
+          </Link>
+        </div>
         <div className="home-info__actions">
           <Link to={SUMATE_PATH} className="home-info__action">
             <PeopleIcon />
