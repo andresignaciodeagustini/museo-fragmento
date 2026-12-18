@@ -571,12 +571,17 @@ const familiaWilliams = {
 
 /* =====================================================================
    DONAR
-   Alias y titular: completar ALIAS_DONACION y TITULAR_DONACION cuando
-   la Asociación los envíe.
+   Datos de la cuenta de la Asociación para recibir donaciones.
    ===================================================================== */
-const ALIAS_DONACION = ""; // TODO: alias de la cuenta
-const TITULAR_DONACION = ""; // TODO: titular de la cuenta
-const PROXIMAMENTE = { es: "Próximamente", en: "Coming soon" };
+const DATOS_DONACION = [
+  { rol: { es: "Alias", en: "Alias" }, nombre: "BAHIA.FOLIO.DESTACA" },
+  { rol: { es: "CBU", en: "CBU" }, nombre: "2850684130094246878371" },
+  {
+    rol: { es: "Titular", en: "Account holder" },
+    nombre: "Asociación Amigos Casa sobre el Arroyo Mar del Plata",
+  },
+  { rol: { es: "CUIT", en: "Tax ID (CUIT)" }, nombre: "30-71449541-7" },
+];
 
 const donar = {
   hero: {
@@ -607,16 +612,7 @@ const donar = {
           listas: [
             {
               titulo: { es: "Datos para tu donación", en: "Donation details" },
-              items: [
-                {
-                  rol: { es: "Alias", en: "Alias" },
-                  nombre: ALIAS_DONACION || PROXIMAMENTE,
-                },
-                {
-                  rol: { es: "Titular", en: "Account holder" },
-                  nombre: TITULAR_DONACION || PROXIMAMENTE,
-                },
-              ],
+              items: DATOS_DONACION,
             },
           ],
           destacado: { es: "¡Gracias por ser parte!", en: "Thank you for being part of it!" },
